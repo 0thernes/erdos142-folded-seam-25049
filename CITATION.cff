@@ -1,25 +1,39 @@
 cff-version: 1.2.0
-message: Please cite this version of the software if you use it.
+message: "Please cite this version of the software if you use it. The accompanying preprint is cited separately (see references)."
 type: software
-title: 'A folded seam for progression-free sets of integers: exact certificate and scoped
-  Lean checks'
-version: 1.0.0
+title: "A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks"
+version: 1.0.1
+date-released: 2026-12-31
 license: Apache-2.0
+repository-code: "https://github.com/0thernes/erdos142-folded-seam-25049"
+url: "https://github.com/0thernes/erdos142-folded-seam-25049"
 authors:
-- given-names: Alexander Stephen
-  family-names: Donahue
-  orcid: https://orcid.org/0009-0006-8168-9648
+  - given-names: Alexander Stephen
+    family-names: Donahue
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, WA, USA"
 keywords:
-- additive combinatorics
-- three-term arithmetic progressions
-- Behrend construction
-- Roth numbers
-- optimization constant 4c
-- Lean 4
-- Python
-abstract: Exact rational checks for the folded-seam construction at 3629/6250, a second
-  integration by one-dimensional primitives, six rejection controls, and partial Lean
-  4.35.0 formalization. The all-length selection lemma takes the hit count, payment
-  and range as inputs. Not a formal verification of the entire mathematical result.
-  Developed with substantial assistance from Codex and ChatGPT Dot in design, verification,
-  programming and writing. No independent human review is asserted.
+  - additive combinatorics
+  - three-term arithmetic progressions
+  - Behrend construction
+  - Roth numbers
+  - optimization constant 4c
+  - Lean 4
+  - Python
+abstract: >-
+  Exact rational checks for the folded-seam construction at 3629/6250, a second
+  integration by one-dimensional primitives, six rejection controls, and partial
+  Lean 4.35.0 formalization. The all-length selection lemma takes the hit count,
+  payment and range as inputs. Not a formal verification of the entire
+  mathematical result. Developed with substantial assistance from Codex and
+  ChatGPT Dot in design, verification, programming and writing. No independent
+  human review is asserted.
+references:
+  - type: unpublished
+    title: "A folded seam for progression-free sets of integers"
+    authors:
+      - given-names: Alexander Stephen
+        family-names: Donahue
+        orcid: "https://orcid.org/0009-0006-8168-9648"
+    year: 2026
+    notes: "Research preprint, discrete appendix (Odd-Grid.pdf), and binary supplement (Binary-Bound.pdf), version 1.0.0, 31 December 2026. Unrefereed, computer-assisted."

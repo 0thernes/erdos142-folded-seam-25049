@@ -1,13 +1,21 @@
 # A folded seam for progression-free sets of integers
 
-**Reproducibility package · v1.0.0 · Alexander Stephen Donahue**
+**Reproducibility package · v1.0.1 · Alexander Stephen Donahue**
 
 The accompanying unrefereed computer-assisted argument constructs a subset of
 [1,N] of size at least N · 2^(−2.5049 √(log₂ N)) containing no nonconstant
 three-term arithmetic progression, for every sufficiently large integer N.
 This is an **upper** bound on the binary Behrend coefficient C₄c. It is not an
 optimality claim, a solution of Erdős #142, or a claim of end-to-end formalization.
-Start with the paper and its discrete appendix. See SOURCES.txt for prior work.
+Start with the paper and its discrete appendix. See [STATEMENT.md](STATEMENT.md)
+for the formal statement, evidence map and falsification protocol, [SCOPE.md](SCOPE.md)
+for proof obligations, [docs/folded-seam-review.html](docs/folded-seam-review.html)
+for the standalone review atlas, and [SOURCES.txt](SOURCES.txt) for prior work.
+
+> **Release note (v1.0.1):** Same mathematics, exact certificate (`exact/table.json`),
+> and Lean code as `v1.0.0` (`a152d44`). `v1.0.1` updates `CITATION.cff` and `.zenodo.json`
+> (removing the hardcoded version field), adds `STATEMENT.md`, `docs/folded-seam-review.html`,
+> and an RFC 3161 timestamp (`SHA256SUMS.tsr`).
 
 ## Reproduce the exact arithmetic
 
@@ -67,4 +75,5 @@ Substantial AI assistance from Codex and ChatGPT Dot contributed to the
 geometric design, adversarial testing, implementation, verification and
 writing. An independent arithmetic cross-check is not independent human review.
 When reporting a failure, specify the release, exact command, input digest,
-actual result and first violated hypothesis. License: Apache-2.0 (LICENSE).
+actual result and first violated hypothesis. License: Apache-2.0 (LICENSE);
+preprint text and figures in the release archive are CC BY 4.0.

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folded Seam for C₄c ≤ 2.5049 — Verification &amp; Review Atlas (v1.0.1)</title>
+<style>
+  :root {
+    --bg: #0d1117; --surface: #161b22; --border: #30363d;
+    --text: #e6edf3; --muted: #8b949e; --accent: #58a6ff;
+    --ok: #3fb950; --warn: #d29922; --code-bg: #0b0f14;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #ffffff; --surface: #f6f8fa; --border: #d0d7de;
+      --text: #1f2328; --muted: #59636e; --accent: #0969da;
+      --ok: #1a7f37; --warn: #9a6700; --code-bg: #f0f3f6;
+    }
+  }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); margin: 0; line-height: 1.6; }
+  main { max-width: 960px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1, h2, h3 { line-height: 1.25; }
+  h1 { font-size: 1.9rem; margin-bottom: 0.25rem; }
+  h2 { margin-top: 2.25rem; border-bottom: 1px solid var(--border); padding-bottom: 0.35rem; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .subtitle { color: var(--muted); margin-top: 0; }
+  .banner { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--warn); padding: 0.9rem 1.1rem; border-radius: 6px; margin: 1.25rem 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.9rem; margin: 1.25rem 0; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 0.9rem 1rem; }
+  .card .label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .card .val { font-size: 1.35rem; font-weight: 700; margin-top: 0.2rem; }
+  .card .sub { font-size: 0.82rem; color: var(--muted); margin-top: 0.2rem; }
+  .ok { color: var(--ok); }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+  th, td { border: 1px solid var(--border); padding: 0.55rem 0.7rem; text-align: left; vertical-align: top; }
+  th { background: var(--surface); }
+  pre, code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.86rem; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 6px; padding: 0.9rem 1rem; overflow-x: auto; }
+  code { background: var(--code-bg); padding: 0.1rem 0.3rem; border-radius: 4px; }
+  pre code { background: none; padding: 0; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>A folded seam for progression-free sets of integers</h1>
+  <p class="subtitle">Verification &amp; Review Atlas · Release <code>v1.0.1</code> (same mathematics as <code>v1.0.0</code>, commit <code>a152d44</code>) · Alexander Stephen Donahue (ORCID <code>0009-0006-8168-9648</code>) · 31 December 2026</p>
+
+  <div class="banner">
+    <strong>Scope &amp; Honesty Notice:</strong> Unrefereed, computer-assisted preprint and reproducibility package prepared with substantial AI assistance (Codex and ChatGPT Dot). No independent human review is claimed. Lean 4.35.0 coverage is partial and conditional on the explicit hypothesis <code>FoldEnvelope.Family J</code>. This is an <strong>upper bound</strong> on <em>C</em><sub>4c</sub> only; no optimality claim is made and Erdős Problem #142 remains open.
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="label">Reported Upper Bound</div>
+      <div class="val">C₄c ≤ 2.5049</div>
+      <div class="sub">Eventual binary Behrend constant</div>
+    </div>
+    <div class="card">
+      <div class="label">Limiting Enclosure</div>
+      <div class="val">2.5048499084…</div>
+      <div class="sub">Strict interval (2.50484990840, 2.50484990842)</div>
+    </div>
+    <div class="card">
+      <div class="label">Exact Arithmetic</div>
+      <div class="val ok">PASS (0 diff)</div>
+      <div class="sub">3,525 ordinary + 26 folded pieces; 6/6 controls rejected</div>
+    </div>
+    <div class="card">
+      <div class="label">Scoped Lean 4.35.0</div>
+      <div class="val ok">121 / 121</div>
+      <div class="sub">leanchecker + nanoda_bin; 2/2 negative controls rejected</div>
+    </div>
+  </div>
+
+  <h2>1. Mathematical Claim &amp; Comparison</h2>
+  <p>For every sufficiently large integer <em>N</em>, the folded-seam construction at exact rational rate <code>3629/6250</code> (cut <code>253/360</code>, activation <code>1016/2375</code>) produces a subset of <code>[1, N]</code> with no nonconstant three-term arithmetic progression and cardinality at least <code>N · 2^(−2.5049 √(log₂ N))</code>. The limiting coefficient <code>√(8 log₂(6250/3629))</code> lies strictly between <code>2.50484990840</code> and <code>2.50484990842</code>. That lower endpoint is not a lower bound on <em>C</em><sub>4c</sub>.</p>
+  <table>
+    <thead><tr><th>Candidate (unrefereed)</th><th>C₄c Upper Bound</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td><strong>This release — folded seam (3629/6250)</strong></td><td><strong>2.5049</strong></td><td>Exact rational dual-path replay + scoped Lean 4.35.0</td></tr>
+      <tr><td>Zachary J. Lewis — tower interpolation</td><td>2.505331884336507</td><td>Repo pushed 24 Dec 2026</td></tr>
+      <tr><td>Donahue — two-regime joint profile [Don2026-4c4]</td><td>2.505331884734</td><td>Previous starred value listed in Tao's 4c table</td></tr>
+    </tbody>
+  </table>
+
+  <h2>2. Evidence Map</h2>
+  <table>
+    <thead><tr><th>Component</th><th>Verification Method</th><th>Status / Artifact</th></tr></thead>
+    <tbody>
+      <tr><td>Fixed-chart geometry, mixed-carry exclusion, transfer</td><td>Preprint proof (unformalized)</td><td><code>Folded-Seam.pdf</code> §§1–8, <code>Odd-Grid.pdf</code>, <code>Binary-Bound.pdf</code></td></tr>
+      <tr><td>Off-plateau ordinary residual (&gt; 10⁻⁶, 3,525 intervals)</td><td>Exact Python <code>Fraction</code> (chord &amp; tangent)</td><td><code>exact/verify.py</code>, <code>exact/one.py</code>, <code>exact/compare.py</code></td></tr>
+      <tr><td>Folded marked return (&gt; 3629/6250 + 7/100000, 26 pieces)</td><td>Exact Python <code>Fraction</code> (polygon &amp; 1D primitives)</td><td>Zero rational difference across all 4 terms + residual + folds</td></tr>
+      <tr><td>Adversarial robustness</td><td>6 deliberately corrupted inputs</td><td><code>exact/controls.py</code>: 6/6 rejected (spike, wrong jump, zero entry, missing mesh cut, too much rate, missing seam)</td></tr>
+      <tr><td>Exact integer margin (<code>FoldBinary.strictMargin</code>)</td><td>Lean 4.35.0 kernel proof (0 axioms)</td><td><code>lean/BinaryBound.lean</code></td></tr>
+      <tr><td>Every-length &amp; eventual integer bound</td><td>Conditional Lean 4.35.0 proof assuming <code>Family J</code></td><td><code>lean/Envelope.lean</code> (<code>everyLength</code>), <code>lean/BinaryBound.lean</code> (<code>eventual</code>)</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Reproduce &amp; Falsify</h2>
+  <p>Full formal statement, proof boundary, and falsification criteria are in <a href="../STATEMENT.md"><code>STATEMENT.md</code></a> and <a href="../SCOPE.md"><code>SCOPE.md</code></a>.</p>
+<pre><code># 1. Integrity and exact arithmetic (Bash, GNU coreutils, Python 3.12 stdlib)
+sha256sum -c SHA256SUMS
+bash replay-exact.sh
+
+# 2. Scoped Lean 4.35.0 kernel replay (Linux x86-64, official Lean 4.35.0 at MESH_DIST)
+MESH_DIST=/absolute/path/to/lean-4.35.0-linux bash replay-lean.sh</code></pre>
+  <p>Shared certificate <code>exact/table.json</code> SHA-256: <code>a43102976c228c5353f3b962e025f13030a212af5052f6bf866de40eca2ce2b2</code>.</p>
+  <p><strong>Independent machine replay receipt (31 December 2026, not human review):</strong> On a separate Linux box, <code>replay-exact.sh</code> matched all file hashes, produced zero rational differences between both exact paths, confirmed <code>2.50484990840 &lt; limiting coefficient &lt; 2.50484990842</code>, and rejected 6/6 negative controls. Under official Lean 4.35.0, both <code>leanchecker</code> and <code>nanoda_bin</code> accepted all 121 endpoints (116/116 main, 5/5 binary) and rejected both negative controls.</p>
+
+  <h2>4. Preprint &amp; Release Artifacts</h2>
+  <ul>
+    <li><code>Folded-Seam-Preprint-v1.0.0.zip</code> (CC BY 4.0; PDFs + LaTeX sources) — SHA-256 <code>28cadcdd68ed39fc13409fbd24024401320893bdbe5283652bcee421b368ceb5</code></li>
+    <li><code>Folded-Seam.pdf</code> — SHA-256 <code>41796c875a98bec2a34aed5cd3f5cf5989499f98c87fa896e7a3c454a745e881</code></li>
+    <li><code>Odd-Grid.pdf</code> — SHA-256 <code>bf9cf8852e3a5462bf9ecf99819435dfd720ada9b68fa30c3cebda9229d48fb3</code></li>
+    <li><code>Binary-Bound.pdf</code> — SHA-256 <code>7c1d36cecdec83c92551dbedbcfd78754e5b61149e1bf6411b83460d579a5f82</code></li>
+    <li>Software repository: <a href="https://github.com/0thernes/erdos142-folded-seam-25049"><code>github.com/0thernes/erdos142-folded-seam-25049</code></a> (Apache-2.0)</li>
+    <li>Tao's 4c table: <a href="https://github.com/teorth/optimizationproblems/blob/main/constants/4c.md"><code>teorth/optimizationproblems/constants/4c.md</code></a></li>
+  </ul>
+
+  <footer>
+    Software license: Apache-2.0 · Preprint text &amp; figures: CC BY 4.0 · Report any reproduction failure via <a href="https://github.com/0thernes/erdos142-folded-seam-25049/issues">GitHub Issues</a>.
+  </footer>
+</main>
+</body>
+</html>

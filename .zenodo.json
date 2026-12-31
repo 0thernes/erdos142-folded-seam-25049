@@ -1,15 +1,15 @@
 {
   "title": "A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks",
-  "description": "<p>Exact rational checks for the folded-seam construction at 3629/6250, a second integration by one-dimensional primitives, six rejection controls, and partial Lean 4.35.0 formalization. The all-length selection lemma takes the hit count, payment and range as inputs. Not a formal verification of the entire mathematical result. Developed with substantial assistance from Codex and ChatGPT Dot in design, verification, programming and writing. No independent human review is asserted.</p>",
+  "description": "<p>Exact rational checks for the folded-seam construction at 3629/6250, a second integration by one-dimensional primitives, six rejection controls, and partial Lean 4.35.0 formalization. The all-length selection lemma takes the hit count, payment and range as inputs. Not a formal verification of the entire mathematical result. Developed with substantial assistance from Codex and ChatGPT Dot in design, verification, programming and writing. No independent human review is asserted.</p><p>The accompanying unrefereed, computer-assisted preprint gives an upper bound of 2.5049 on the binary Behrend coefficient C_4c. It is not a solution of Erdős problem 142.</p>",
   "upload_type": "software",
   "creators": [
     {
       "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
       "orcid": "0009-0006-8168-9648"
     }
   ],
   "license": "apache-2.0",
-  "version": "1.0.0",
   "keywords": [
     "additive combinatorics",
     "three-term arithmetic progressions",
@@ -20,5 +20,6 @@
     "Python"
   ],
   "access_right": "open",
-  "language": "eng"
+  "language": "eng",
+  "notes": "The Zenodo version is the GitHub release tag. Unrefereed; computer-assisted; Lean coverage is partial and conditional on the hypothesis Family J."
 }
