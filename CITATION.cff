@@ -2,7 +2,12 @@ cff-version: 1.2.0
 message: "Please cite this version of the software if you use it. The accompanying preprint is cited separately (see references)."
 type: software
 title: "A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks"
-version: 1.0.1
+version: 1.0.2
+doi: "10.5281/zenodo.25839668"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25839667"
+    description: "Zenodo concept DOI for all versions."
 date-released: 2026-12-31
 license: Apache-2.0
 repository-code: "https://github.com/0thernes/erdos142-folded-seam-25049"

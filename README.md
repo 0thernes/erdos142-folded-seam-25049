@@ -1,6 +1,10 @@
 # A folded seam for progression-free sets of integers
 
-**Reproducibility package · v1.0.1 · Alexander Stephen Donahue**
+**Reproducibility package · v1.0.2 · Alexander Stephen Donahue**
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839668.svg)](https://doi.org/10.5281/zenodo.25839668)
+
+**Cite:** Donahue, Alexander Stephen (2026). *A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25839668. Concept DOI for all versions: https://doi.org/10.5281/zenodo.25839667.
 
 The accompanying unrefereed computer-assisted argument constructs a subset of
 [1,N] of size at least N · 2^(−2.5049 √(log₂ N)) containing no nonconstant
