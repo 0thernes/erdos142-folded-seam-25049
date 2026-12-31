@@ -1,0 +1,19 @@
+## Source identities and comparison
+[G] Alex Gu, 14 Dec 2026, Sections 2–4. Inspected byte identity:
+https://github.com/FireflySentinel/optimization-constants-llm-experiment/blob/313f0c257094b1c48ebd01b0a9d8598ae73de5a9/behrend-constant/PROOF.md#L21-L121
+Git blob 29a7d54ce12b31dc207a48c1d619ee0587f2ed17. SHA-256 d020565258d98844ccbf6a28dcaec1163a568f5731bdcd3366b833710b3719c9.
+
+[L] Zachary J. Lewis, two-regime geometry. See the row definition at 458–533, parameter invariants at 535–646, signed transition lines 649–763, fresh transition 764–808.
+https://github.com/ZachL111/erdos-142/blob/d747596743effbbdb96fe55858a8ac78c483f1c5/two-regime-tower/main.tex#L458-L808
+Git blob c680f3e040aa4818167c42f0b87b888a6f0a3fdc. SHA-256 2b21c58adbdff3f246ec61bf13c6d0cff844b87298847e57a91c6672250b0b3e.
+
+[I] Interpolation paper, Section 2, threshold conventions and base layer. The following URL follows a moving branch. Compare bytes to the exact Git blob and hash, not just the path.
+https://github.com/ZachL111/erdos-142/blob/main/tower-interpolation/main.tex#L122-L171
+Git blob 06106bb2c21b536d8bd77c870abd0354161234e3. SHA-256 89978e7fd2bf5c610d15df242c08b042c016f3f329570d826127d93154646992.
+
+RowMemoryBehrend (Alexander Donahue, prior benchmark and bridge, not imported):
+https://github.com/0thernes/erdos142-row-memory-behrend-2505332611/tree/935a6abc80b40e8382ab6f988d7acf672a24936c
+Defs.lean Git blob c94f4e658ab6c0d130b612b85338f890905ff886
+LatticeBridge.lean Git blob 1d55f9642c6064e9b1ab20798a76e1ad84236d52
+Lean 4.35.0, mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679. No Mathlib compiled in this release. The earlier arbitrary-dimensional signed-row analysis is motivation, not an input. Cut, Transfer, HeightBins and LeastColumn were reused from the previous same-grid study (archive 8d8c2f60d3fe9fbf84704fe759b001e1fb474e085f266ecd0d412ac606637c33).
+Source of the corrected chart, finite-block compactness argument and 1D transformation: Donahue with Codex assistance, 31 December 2026. No name or affiliation of an outside reviewer is asserted.

@@ -1,0 +1,5 @@
+'FoldBinary.scaleLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FoldBinary.growth' depends on axioms: [propext, Quot.sound]
+'FoldBinary.strictMargin' does not depend on any axioms
+'FoldBinary.expGate' depends on axioms: [propext]
+'FoldBinary.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]

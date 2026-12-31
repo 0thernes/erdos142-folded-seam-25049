@@ -1,0 +1,25 @@
+theorem FoldBinary.eventual :
+  forall {J : Nat},
+  LT.lt (OfNat.ofNat 0) J → FoldEnvelope.Family J → (forall (N : Nat),
+  LT.lt (FoldEnvelope.cap (FoldBinary.cutoff J)) N → Exists
+    (fun (E : Nat) =>
+    Exists
+      (fun (U : Nat) =>
+      Exists
+        (fun (G : Nat → Nat) =>
+        And (LT.lt (HPow.hPow (OfNat.ofNat 2) E) N)
+          (And
+            (LT.lt (HMul.hMul (HPow.hPow (OfNat.ofNat 10000) (OfNat.ofNat 2)) (HPow.hPow U (OfNat.ofNat 2)))
+              (HMul.hMul (HPow.hPow (OfNat.ofNat 25049) (OfNat.ofNat 2)) E))
+            (And (IntervalCut.IsIndicator G)
+              (And (IntervalCut.Supported N G)
+                (And (IntervalCut.APFree G)
+                  (LE.le N (HMul.hMul (HPow.hPow (OfNat.ofNat 2) U) (IntervalCut.total G N))))))))))) :=
+  _
+
+axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
+
+axiom propext {a b : Prop} : Iff a b → Eq a b
+
+axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b → Eq (Quot.mk r a) (Quot.mk r b)
+

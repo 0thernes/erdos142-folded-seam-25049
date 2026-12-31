@@ -1,0 +1,8 @@
+FoldEnvelope.everyLength {J : Nat} (hJ : 0 < J) (family : FoldEnvelope.Family J) (N : Nat) (hn : 0 < N) :
+  ∃ t G,
+    0 < t ∧
+      N ≤ FoldEnvelope.cap t ∧
+        (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+          IntervalCut.IsIndicator G ∧
+            IntervalCut.Supported N G ∧
+              IntervalCut.APFree G ∧ N ≤ 204 * J * t * 2 ^ (80 * FoldScale.s * t) * IntervalCut.total G N

@@ -1,0 +1,30 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks",
+  "version": "1.0.0",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0006-8168-9648",
+      "givenName": "Alexander Stephen",
+      "familyName": "Donahue"
+    }
+  ],
+  "description": "Exact rational checks for the folded-seam construction at 3629/6250, a second integration by one-dimensional primitives, six rejection controls, and partial Lean 4.35.0 formalization. The all-length selection lemma takes the hit count, payment and range as inputs. Not a formal verification of the entire mathematical result. Developed with substantial assistance from Codex and ChatGPT Dot in design, verification, programming and writing. No independent human review is asserted.",
+  "license": "https://spdx.org/licenses/Apache-2.0.html",
+  "programmingLanguage": [
+    "Python 3",
+    "Lean 4",
+    "Bash"
+  ],
+  "keywords": [
+    "additive combinatorics",
+    "three-term arithmetic progressions",
+    "Behrend construction",
+    "Roth numbers",
+    "optimization constant 4c",
+    "Lean 4",
+    "Python"
+  ]
+}

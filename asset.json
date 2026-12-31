@@ -1,0 +1,9 @@
+{
+  "browser_download_url": "https://github.com/leanprover/lean4/releases/download/v4.35.0/lean-4.35.0-linux.tar.zst",
+  "name": "lean-4.35.0-linux.tar.zst",
+  "id": 634574462,
+  "size": 594481375,
+  "digest": "sha256:7289597a44543246c9227b8cae501767e095ce17f6d448b95fc4a8dc97268f6d",
+  "created_at": "2026-10-12T18:11:58Z",
+  "updated_at": "2026-10-12T18:12:53Z"
+}

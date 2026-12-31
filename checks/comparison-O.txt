@@ -1,0 +1,21 @@
+table sha256 a43102976c228c5353f3b962e025f13030a212af5052f6bf866de40eca2ce2b2
+off-plateau intervals 3525 certified residual > 1/10^6, positive test function
+parameters 19/16 -1/6 19/200 39/200 -293/1000 -257/1000 2 7/500 1/250 rate 3629/6250 cut 253/360 activation 1016/2375
+pieces 26 contributions (display only) 0.3769531124025591 0.16662186258354675 0.002224901412807457 0.034924688509702664
+residual (display only) 8.456490861593332e-05
+PASS exact marked return > rate + 7/100000
+E 84474000 min ordinary independent residual 1.3927412565914632e-06
+four terms 0.3769531124025591 0.16662186258354675 0.002224901412807457 0.034924688509702664
+low and high before discount (0.014383468601203509, 0.009165746615928479)
+surplus 8.456490861593332e-05
+exact fraction hashes 255e08698cb956cea9477922ccb53d2ffec90012bc2906cede9b4a81385692cf 248ae8b90076370aa854bedef759823ffb6dfcde42971931b43bd13dd69f0241 6721a732971078412083ed7637a61cd4f9e7c3e3546cc6922c02320034531c64 0489a099216107efa12f946b196ca641543510315873eec5215c5766b23e3218 92754373b8552dc8f83755c06902b092766b3364cd635e2454894a1a2cc0cd22
+one first exact rational difference = 0
+two second exact rational difference = 0
+three third exact rational difference = 0
+four fourth exact rational difference = 0
+res res exact rational difference = 0
+low fold and high fold each matched exactly
+ordinary global residual lower (chord) 1.318390807002043e-06
+ordinary global residual lower (tangent) 1.3927412565914632e-06
+2.50484990840 < limiting coefficient < 2.50484990842
+PASS second scale gate

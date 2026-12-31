@@ -1,0 +1,8 @@
+EXACT log2(6250/3629) < 7843/10000; 8*7843/10000 < (25049/10000)^2 < (2505/1000)^2
+one finite choice k=1000000; 1/10000 loss prefactor, total log2 loss/dimension < .784314
+rejected: spike
+rejected: wrong jump
+rejected: zero entry
+rejected: missing mesh cut
+rejected: too much rate
+rejected: missing seam

@@ -1,0 +1,8 @@
+SHA-256 of export: b1a89bd6b115ccc820c1ba5efc31e6693d035381c4bd69358ffa70f153eed090
+Axioms in transitive export: ['Classical.choice', 'Quot.sound', 'propext']
+proof FoldBinary.scaleLarge
+proof FoldBinary.growth
+proof FoldBinary.strictMargin
+proof FoldBinary.expGate
+proof FoldBinary.eventual
+named endpoints with proof values: 5

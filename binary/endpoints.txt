@@ -1,0 +1,5 @@
+FoldBinary.scaleLarge
+FoldBinary.growth
+FoldBinary.strictMargin
+FoldBinary.expGate
+FoldBinary.eventual

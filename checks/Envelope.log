@@ -1,0 +1,5 @@
+'FoldEnvelope.leastAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FoldEnvelope.chooseScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FoldEnvelope.blockMargin' depends on axioms: [propext, Quot.sound]
+'FoldEnvelope.hitRate' depends on axioms: [propext, Quot.sound]
+'FoldEnvelope.everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
