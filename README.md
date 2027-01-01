@@ -1,12 +1,12 @@
 # A folded seam for progression-free sets of integers
 
-**Reproducibility package · v1.1.0 (prepared, not released) · Alexander Stephen Donahue** · ORCID [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)
+**Reproducibility package · v1.1.0 · Alexander Stephen Donahue** · ORCID [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839668.svg)](https://doi.org/10.5281/zenodo.25839668)
 
 **Cite:** Donahue, Alexander Stephen (2026). *A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25839668. Concept DOI for all versions: https://doi.org/10.5281/zenodo.25839667.
 
-v1.1.0 has no DOI yet. It is prepared on branch `v1.1.0-family-j` and is not tagged or released. Until it is released, cite v1.0.2 and name the branch commit for the Family J proof.
+v1.1.0 is released from tag `v1.1.0`. Its version DOI is recorded in the citation below once Zenodo has minted it; the concept DOI for all versions is https://doi.org/10.5281/zenodo.25839667.
 
 The accompanying unrefereed computer-assisted argument constructs a subset of
 [1,N] of size at least N · 2^(−2.5049 √(log₂ N)) containing no nonconstant
@@ -41,11 +41,8 @@ On a disposable copy, use Bash, GNU coreutils and Python 3.12 (standard library)
 
     sha256sum -c SHA256SUMS
 
-On branch `v1.1.0-family-j`, `SHA256SUMS` and its RFC 3161 timestamp `SHA256SUMS.tsr` are the
-v1.0.2 manifest, kept unchanged as a historical record. Five files changed for v1.1.0
-(`README.md`, `STATEMENT.md`, `SCOPE.md`, `CITATION.cff`, `.zenodo.json`), so checking that
-manifest on this branch reports those five as changed. On this branch `SHA256SUMS` has been regenerated for the v1.1.0 tree; it is not
-timestamped, and `SHA256SUMS.tsr` timestamps the v1.0.2 manifest only.
+`SHA256SUMS` is the manifest of the v1.1.0 tree. `SHA256SUMS.tsr` is the RFC 3161
+timestamp of the v1.0.2 manifest and is kept unchanged as a historical record.
     bash replay-exact.sh
 
 Alternatively, from exact/ run:

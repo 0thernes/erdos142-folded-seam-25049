@@ -1,6 +1,6 @@
 # Formal Statement, Evidence Map, and Falsification Protocol
 
-**Package:** `0thernes/erdos142-folded-seam-25049` · **Version:** `v1.1.0` (prepared on branch `v1.1.0-family-j`, not released; previous release `v1.0.2`) · **Author:** Alexander Stephen Donahue (ORCID `0009-0006-8168-9648`) · **Date:** 1 January 2027
+**Package:** `0thernes/erdos142-folded-seam-25049` · **Version:** `v1.1.0` (release `v1.1.0`; previous release `v1.0.2`) · **Author:** Alexander Stephen Donahue (ORCID `0009-0006-8168-9648`) · **Date:** 1 January 2027
 
 > **Scope notice.** Unrefereed, computer-assisted research package prepared with substantial AI assistance (Codex and ChatGPT Dot). No independent human peer review is claimed. In v1.1.0 the hypothesis `FoldEnvelope.Family J` is proved in Lean at the chart budget (`familyJ`), so the discrete integer endpoint is formalized with only its length conditions. The passage from that endpoint to $C_{4c} \le 2.5049$ is an elementary written comparison, and the preprint's geometric arguments are not formalized end to end. This is an **upper bound** on $C_{4c}$ only; it does not claim optimality and does not solve Erdős Problem #142.
 
