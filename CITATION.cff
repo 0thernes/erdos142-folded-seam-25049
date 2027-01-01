@@ -2,13 +2,16 @@ cff-version: 1.2.0
 message: "Please cite this version of the software if you use it. The accompanying preprint is cited separately (see references)."
 type: software
 title: "A folded seam for progression-free sets of integers: exact certificate and Lean proof of the discrete integer endpoint"
-version: 1.1.0
-doi: "10.5281/zenodo.25855211"
+version: 1.1.1
+doi: "10.5281/zenodo.25856395"
 date-released: 2027-01-01
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25839667"
     description: "Zenodo concept DOI for all versions."
+  - type: doi
+    value: "10.5281/zenodo.25855211"
+    description: "Zenodo DOI of v1.1.0, the archive of the Lean proof of Family J. v1.1.1 adds only the self-contained Palomar Challenge."
 license: Apache-2.0
 repository-code: "https://github.com/0thernes/erdos142-folded-seam-25049"
 url: "https://github.com/0thernes/erdos142-folded-seam-25049"
