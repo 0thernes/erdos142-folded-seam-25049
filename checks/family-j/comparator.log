@@ -1,0 +1,411 @@
+# lake comparator, Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+UTC 2027-01-01T00:03:19Z
+# command: lake comparator --config comparator.json --inadvisably-no-sandbox
+# note: the bwrap sandbox could not start on this machine (bwrap: Can't create file /run/user: Read-only file system).
+# The sources are our own, already kernel-checked, not adversarial input.
+# config:
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FamilyJ",
+  "theorem_names": ["familyJ", "everyLength", "eventual"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+ℹ [2/15] Replayed Cut
+info: lean/Cut.lean:172:0: 'IntervalCut.odd_base_adjustment' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:174:0: 'IntervalCut.total_blocks' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:175:0: 'IntervalCut.average_witness' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:176:0: 'IntervalCut.cut_apfree' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:177:0: 'IntervalCut.slice' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:178:0: 'IntervalCut.cube_slice' depends on axioms: [propext, Quot.sound]
+ℹ [3/15] Replayed HeightBins
+info: lean/HeightBins.lean:216:0: 'C4cHeight.same_bin_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:217:0: 'C4cHeight.same_bin_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:218:0: 'C4cHeight.same_bin_excludes_large_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:219:0: 'C4cHeight.height_layer_ap_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:220:0: 'C4cHeight.height_layer_ap_free_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:221:0: 'C4cHeight.totalCounts_cons_mono' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:222:0: 'C4cHeight.totalCounts_cons_covered' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:223:0: 'C4cHeight.covered_length_le_total' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:224:0: 'C4cHeight.totalCounts_le_cap' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:225:0: 'C4cHeight.exists_max_count' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:226:0: 'C4cHeight.finite_bin_average' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:227:0: 'C4cHeight.count_bin_map_filter' depends on axioms: [propext]
+info: lean/HeightBins.lean:228:0: 'C4cHeight.height_bin_average' depends on axioms: [propext, Quot.sound]
+ℹ [4/15] Replayed LeastColumn
+info: lean/LeastColumn.lean:121:0: 'LeastColumn.first_failure' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:122:0: 'LeastColumn.divide_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:123:0: 'LeastColumn.cancel_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:124:0: 'LeastColumn.earlier' depends on axioms: [propext]
+info: lean/LeastColumn.lean:125:0: 'LeastColumn.residue_endpoints' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:126:0: 'LeastColumn.divisibility_gap' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:127:0: 'LeastColumn.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:128:0: 'LeastColumn.shifted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:129:0: 'LeastColumn.least_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/15] Replayed Transfer
+info: lean/Transfer.lean:137:0: 'FiniteTransfer.find_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:138:0: 'FiniteTransfer.layer_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:139:0: 'FiniteTransfer.length_labels' depends on axioms: [propext, Quot.sound]
+info: lean/Transfer.lean:140:0: 'FiniteTransfer.count_labels' depends on axioms: [propext]
+info: lean/Transfer.lean:141:0: 'FiniteTransfer.covered' depends on axioms: [propext, Quot.sound]
+info: lean/Transfer.lean:142:0: 'FiniteTransfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:173:0: 'FiniteTransfer.bounded_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/15] Replayed FoldAll
+info: lean/FoldAll.lean:96:0: 'FoldAll.finiteSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAll.lean:97:0: 'FoldAll.rate51' does not depend on any axioms
+info: lean/FoldAll.lean:98:0: 'FoldAll.rateAmplify' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAll.lean:99:0: 'FoldAll.coefficient' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAll.lean:100:0: 'FoldAll.allNEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/15] Replayed FoldAverage
+info: lean/FoldAverage.lean:189:0: 'FoldAverage.boundedKeys' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:190:0: 'FoldAverage.endpointBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAverage.lean:191:0: 'FoldAverage.total_mul_left' depends on axioms: [propext]
+info: lean/FoldAverage.lean:192:0: 'FoldAverage.independentBlockHits' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:193:0: 'FoldAverage.rotationTotal' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:194:0: 'FoldAverage.eighthShiftTotal' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:195:0: 'FoldAverage.total_add_pointwise' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:196:0: 'FoldAverage.swapTotals' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:197:0: 'FoldAverage.constantTotal' depends on axioms: [propext]
+info: lean/FoldAverage.lean:198:0: 'FoldAverage.parentAverage' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:199:0: 'FoldAverage.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/15] Replayed FoldRat
+info: lean/FoldRat.lean:357:0: 'FoldRat.frac_mod_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:358:0: 'FoldRat.floor_defect_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:359:0: 'FoldRat.rtotal_mul_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:360:0: 'FoldRat.independentBlockHits_le' depends on axioms: [propext, Quot.sound]
+ℹ [9/15] Replayed FoldScale
+info: lean/FoldScale.lean:108:0: 'FoldScale.B_odd' does not depend on any axioms
+info: lean/FoldScale.lean:109:0: 'FoldScale.bernoulli' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:110:0: 'FoldScale.doublingChunk' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:111:0: 'FoldScale.symbolicMargin' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:112:0: 'FoldScale.millionMargin' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:113:0: 'FoldScale.Q_odd' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:114:0: 'FoldScale.Q_square' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:115:0: 'FoldScale.capacity' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:116:0: 'FoldScale.endpoint' depends on axioms: [propext, Quot.sound]
+ℹ [10/15] Replayed OddTransfer
+info: lean/OddTransfer.lean:70:0: 'OddTransfer.oddGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddTransfer.lean:71:0: 'OddTransfer.rowsLower' depends on axioms: [propext, Quot.sound]
+info: lean/OddTransfer.lean:72:0: 'OddTransfer.averageLower' depends on axioms: [propext, Quot.sound]
+info: lean/OddTransfer.lean:73:0: 'OddTransfer.acceptedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/15] Replayed Envelope
+info: lean/Envelope.lean:87:0: 'FoldEnvelope.leastAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Envelope.lean:88:0: 'FoldEnvelope.chooseScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Envelope.lean:89:0: 'FoldEnvelope.blockMargin' depends on axioms: [propext, Quot.sound]
+info: lean/Envelope.lean:90:0: 'FoldEnvelope.hitRate' depends on axioms: [propext, Quot.sound]
+info: lean/Envelope.lean:91:0: 'FoldEnvelope.everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/15] Replayed FoldChart
+info: lean/FoldChart.lean:657:0: 'FoldChart.J_budget_pos' depends on axioms: [propext, Quot.sound]
+info: lean/FoldChart.lean:658:0: 'FoldChart.runBlock_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldChart.lean:659:0: 'FoldChart.familyH_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/15] Replayed BinaryBound
+info: lean/BinaryBound.lean:59:0: 'FoldBinary.scaleLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BinaryBound.lean:60:0: 'FoldBinary.growth' depends on axioms: [propext, Quot.sound]
+info: lean/BinaryBound.lean:61:0: 'FoldBinary.strictMargin' does not depend on any axioms
+info: lean/BinaryBound.lean:62:0: 'FoldBinary.expGate' depends on axioms: [propext]
+info: lean/BinaryBound.lean:63:0: 'FoldBinary.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [14/15] Built Challenge (330ms)
+warning: comparator/Challenge.lean:15:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:17:8: declaration uses `sorry`
+warning: comparator/Challenge.lean:22:8: declaration uses `sorry`
+Build completed successfully (15 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, familyJ, everyLength, eventual, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building FamilyJ
+ℹ [2/59] Replayed Cut
+info: lean/Cut.lean:172:0: 'IntervalCut.odd_base_adjustment' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:174:0: 'IntervalCut.total_blocks' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:175:0: 'IntervalCut.average_witness' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:176:0: 'IntervalCut.cut_apfree' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:177:0: 'IntervalCut.slice' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:178:0: 'IntervalCut.cube_slice' depends on axioms: [propext, Quot.sound]
+ℹ [3/59] Replayed HeightBins
+info: lean/HeightBins.lean:216:0: 'C4cHeight.same_bin_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:217:0: 'C4cHeight.same_bin_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:218:0: 'C4cHeight.same_bin_excludes_large_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:219:0: 'C4cHeight.height_layer_ap_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:220:0: 'C4cHeight.height_layer_ap_free_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:221:0: 'C4cHeight.totalCounts_cons_mono' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:222:0: 'C4cHeight.totalCounts_cons_covered' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:223:0: 'C4cHeight.covered_length_le_total' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:224:0: 'C4cHeight.totalCounts_le_cap' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:225:0: 'C4cHeight.exists_max_count' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:226:0: 'C4cHeight.finite_bin_average' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:227:0: 'C4cHeight.count_bin_map_filter' depends on axioms: [propext]
+info: lean/HeightBins.lean:228:0: 'C4cHeight.height_bin_average' depends on axioms: [propext, Quot.sound]
+ℹ [4/59] Replayed LeastColumn
+info: lean/LeastColumn.lean:121:0: 'LeastColumn.first_failure' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:122:0: 'LeastColumn.divide_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:123:0: 'LeastColumn.cancel_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:124:0: 'LeastColumn.earlier' depends on axioms: [propext]
+info: lean/LeastColumn.lean:125:0: 'LeastColumn.residue_endpoints' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:126:0: 'LeastColumn.divisibility_gap' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:127:0: 'LeastColumn.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:128:0: 'LeastColumn.shifted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:129:0: 'LeastColumn.least_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [5/59] Replayed Transfer
+info: lean/Transfer.lean:137:0: 'FiniteTransfer.find_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:138:0: 'FiniteTransfer.layer_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:139:0: 'FiniteTransfer.length_labels' depends on axioms: [propext, Quot.sound]
+info: lean/Transfer.lean:140:0: 'FiniteTransfer.count_labels' depends on axioms: [propext]
+info: lean/Transfer.lean:141:0: 'FiniteTransfer.covered' depends on axioms: [propext, Quot.sound]
+info: lean/Transfer.lean:142:0: 'FiniteTransfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:173:0: 'FiniteTransfer.bounded_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [6/59] Replayed FoldAll
+info: lean/FoldAll.lean:96:0: 'FoldAll.finiteSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAll.lean:97:0: 'FoldAll.rate51' does not depend on any axioms
+info: lean/FoldAll.lean:98:0: 'FoldAll.rateAmplify' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAll.lean:99:0: 'FoldAll.coefficient' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAll.lean:100:0: 'FoldAll.allNEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [7/59] Replayed FoldAverage
+info: lean/FoldAverage.lean:189:0: 'FoldAverage.boundedKeys' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:190:0: 'FoldAverage.endpointBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAverage.lean:191:0: 'FoldAverage.total_mul_left' depends on axioms: [propext]
+info: lean/FoldAverage.lean:192:0: 'FoldAverage.independentBlockHits' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:193:0: 'FoldAverage.rotationTotal' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:194:0: 'FoldAverage.eighthShiftTotal' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:195:0: 'FoldAverage.total_add_pointwise' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:196:0: 'FoldAverage.swapTotals' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:197:0: 'FoldAverage.constantTotal' depends on axioms: [propext]
+info: lean/FoldAverage.lean:198:0: 'FoldAverage.parentAverage' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:199:0: 'FoldAverage.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/59] Replayed FoldRat
+info: lean/FoldRat.lean:357:0: 'FoldRat.frac_mod_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:358:0: 'FoldRat.floor_defect_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:359:0: 'FoldRat.rtotal_mul_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:360:0: 'FoldRat.independentBlockHits_le' depends on axioms: [propext, Quot.sound]
+ℹ [9/59] Replayed FoldScale
+info: lean/FoldScale.lean:108:0: 'FoldScale.B_odd' does not depend on any axioms
+info: lean/FoldScale.lean:109:0: 'FoldScale.bernoulli' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:110:0: 'FoldScale.doublingChunk' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:111:0: 'FoldScale.symbolicMargin' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:112:0: 'FoldScale.millionMargin' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:113:0: 'FoldScale.Q_odd' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:114:0: 'FoldScale.Q_square' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:115:0: 'FoldScale.capacity' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:116:0: 'FoldScale.endpoint' depends on axioms: [propext, Quot.sound]
+ℹ [10/59] Replayed OddTransfer
+info: lean/OddTransfer.lean:70:0: 'OddTransfer.oddGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddTransfer.lean:71:0: 'OddTransfer.rowsLower' depends on axioms: [propext, Quot.sound]
+info: lean/OddTransfer.lean:72:0: 'OddTransfer.averageLower' depends on axioms: [propext, Quot.sound]
+info: lean/OddTransfer.lean:73:0: 'OddTransfer.acceptedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/59] Replayed Envelope
+info: lean/Envelope.lean:87:0: 'FoldEnvelope.leastAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Envelope.lean:88:0: 'FoldEnvelope.chooseScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Envelope.lean:89:0: 'FoldEnvelope.blockMargin' depends on axioms: [propext, Quot.sound]
+info: lean/Envelope.lean:90:0: 'FoldEnvelope.hitRate' depends on axioms: [propext, Quot.sound]
+info: lean/Envelope.lean:91:0: 'FoldEnvelope.everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/59] Replayed FoldChart
+info: lean/FoldChart.lean:657:0: 'FoldChart.J_budget_pos' depends on axioms: [propext, Quot.sound]
+info: lean/FoldChart.lean:658:0: 'FoldChart.runBlock_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldChart.lean:659:0: 'FoldChart.familyH_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [13/59] Replayed FoldProduct
+info: lean/FoldProduct.lean:119:0: 'FoldProduct.product_count' depends on axioms: [propext, Quot.sound]
+info: lean/FoldProduct.lean:120:0: 'FoldProduct.family_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/59] Replayed FoldMass
+info: lean/FoldMass.lean:142:0: 'FoldMass.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMass.lean:143:0: 'FoldMass.good_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [15/59] Replayed FoldRows
+info: lean/FoldRows.lean:233:0: 'FoldRows.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRows.lean:234:0: 'FoldRows.ordinary_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRows.lean:235:0: 'FoldRows.angular_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRows.lean:236:0: 'FoldRows.restrict_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/59] Replayed FoldGridSum
+info: lean/FoldGridSum.lean:106:0: 'FoldGridSum.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/59] Replayed FoldDiscrepancy
+info: lean/FoldDiscrepancy.lean:129:0: 'FoldDiscrepancy.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldDiscrepancy.lean:130:0: 'FoldDiscrepancy.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18/59] Replayed FoldCount
+info: lean/FoldCount.lean:115:0: 'FoldCount.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCount.lean:116:0: 'FoldCount.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCount.lean:117:0: 'FoldCount.family_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [19/59] Replayed FoldPrimitive
+info: lean/FoldPrimitive.lean:124:0: 'FoldPrimitive.zero_width' depends on axioms: [propext]
+info: lean/FoldPrimitive.lean:125:0: 'FoldPrimitive.split_error1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:126:0: 'FoldPrimitive.split_error2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:127:0: 'FoldPrimitive.split_error3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:128:0: 'FoldPrimitive.prefix_ext' depends on axioms: [propext]
+info: lean/FoldPrimitive.lean:129:0: 'FoldPrimitive.split_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:130:0: 'FoldPrimitive.left_zero_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:131:0: 'FoldPrimitive.right_zero_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:132:0: 'FoldPrimitive.nonnegative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:133:0: 'FoldPrimitive.advance_append' does not depend on any axioms
+info: lean/FoldPrimitive.lean:134:0: 'FoldPrimitive.split_in_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [20/59] Replayed FoldTable
+info: lean/FoldTable.lean:269:0: 'FoldTable.table_mono_ok' depends on axioms: [propext]
+info: lean/FoldTable.lean:270:0: 'FoldTable.enlarged_surplus_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/59] Replayed FoldTableOrd
+info: lean/FoldTableOrd.lean:180:0: 'FoldTableOrd.knot_struct_ok' depends on axioms: [propext]
+info: lean/FoldTableOrd.lean:181:0: 'FoldTableOrd.ord_all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [22/59] Replayed FoldTableBridge
+info: lean/FoldTableBridge.lean:487:0: 'FoldTableBridge.toRat_evalSeg0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTableBridge.lean:488:0: 'FoldTableBridge.toRat_evalSeg1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTableBridge.lean:489:0: 'FoldTableBridge.evalSegRat_0_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTableBridge.lean:490:0: 'FoldTableBridge.evalSegRat_1_antideriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/59] Replayed FoldSpline
+info: lean/FoldSpline.lean:284:0: 'FoldSpline.spline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:285:0: 'FoldSpline.P_rat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:286:0: 'FoldSpline.P_rat_one_of_ge_p_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:287:0: 'FoldSpline.P_rat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:288:0: 'FoldSpline.U1_rat_antideriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/59] Replayed FoldBranch
+info: lean/FoldBranch.lean:212:0: 'FoldBranch.safe_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBranch.lean:213:0: 'FoldBranch.ordinary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBranch.lean:214:0: 'FoldBranch.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBranch.lean:215:0: 'FoldBranch.restrict_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/59] Replayed FoldWitness
+info: lean/FoldWitness.lean:32:0: 'FoldWitness.sumA' does not depend on any axioms
+info: lean/FoldWitness.lean:33:0: 'FoldWitness.sumR' does not depend on any axioms
+ℹ [26/59] Replayed FoldBand
+info: lean/FoldBand.lean:107:0: 'FoldBand.band_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBand.lean:108:0: 'FoldBand.bands_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/59] Replayed FoldLookup
+info: lean/FoldLookup.lean:144:0: 'FoldLookup.lookup_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [28/59] Replayed FoldProbe
+info: lean/FoldProbe.lean:102:0: 'FoldProbe.probe_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [30/59] Replayed FoldCellSpec
+info: lean/FoldCellSpec.lean:119:0: 'FoldProbe.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [31/59] Replayed FoldMassFormula
+info: lean/FoldMassFormula.lean:84:0: 'FoldMassFormula.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [32/59] Replayed FoldPayCheck
+info: lean/FoldPayCheck.lean:101:0: 'FoldPayCheck.direct_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayCheck.lean:102:0: 'FoldPayCheck.high_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayCheck.lean:103:0: 'FoldPayCheck.atR_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/59] Replayed FoldConcave
+info: lean/FoldConcave.lean:117:0: 'FoldConcave.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [34/59] Replayed FoldOrdinary
+info: lean/FoldOrdinary.lean:27:0: 'FoldOrdinary.from_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [35/59] Replayed FoldCellCheck
+info: lean/FoldCellCheck.lean:37:0: 'FoldCell.checked_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [36/59] Replayed FoldPayScore
+info: lean/FoldPayScore.lean:449:0: 'FoldPayScore.scoreAux_stopped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:450:0: 'FoldPayScore.step_wrap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:451:0: 'FoldPayScore.step_gap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:452:0: 'FoldPayScore.signed_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:453:0: 'FoldPayScore.signed_obstruction_stepOrd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/59] Replayed FoldPayNeg
+info: lean/FoldPayNeg.lean:861:0: 'FoldPayNeg.neg_carry_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:862:0: 'FoldPayNeg.neg_carry_angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:863:0: 'FoldPayNeg.neg_carry_seam_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:864:0: 'FoldPayNeg.neg_carry_seam_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:865:0: 'FoldPayNeg.neg_carry_restr_dd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [38/59] Replayed FoldPay
+info: lean/FoldPay.lean:1186:0: 'FoldPay.runBlock_sync_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/59] Replayed FoldPayPivot
+info: lean/FoldPayPivot.lean:1604:0: 'FoldPayPivot.family_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/59] Replayed BinaryBound
+info: lean/BinaryBound.lean:59:0: 'FoldBinary.scaleLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BinaryBound.lean:60:0: 'FoldBinary.growth' depends on axioms: [propext, Quot.sound]
+info: lean/BinaryBound.lean:61:0: 'FoldBinary.strictMargin' does not depend on any axioms
+info: lean/BinaryBound.lean:62:0: 'FoldBinary.expGate' depends on axioms: [propext]
+info: lean/BinaryBound.lean:63:0: 'FoldBinary.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [41/59] Replayed FoldAssembly
+info: lean/FoldAssembly.lean:36:0: FamilyJ.family_of_rows {P R S : Rat → Rat} {D : Rat → Rat → Rat} (c : FoldRows.Rows P D R S) :
+  FoldEnvelope.Family FoldChart.J_budget
+info: lean/FoldAssembly.lean:37:0: FamilyJ.everyLength_of_rows {P R S : Rat → Rat} {D : Rat → Rat → Rat} (c : FoldRows.Rows P D R S) (N : Nat)
+  (hn : 0 < N) :
+  ∃ t G,
+    0 < t ∧
+      N ≤ FoldEnvelope.cap t ∧
+        (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+          IntervalCut.IsIndicator G ∧
+            IntervalCut.Supported N G ∧
+              IntervalCut.APFree G ∧
+                N ≤ 204 * FoldChart.J_budget * t * 2 ^ (80 * FoldScale.s * t) * IntervalCut.total G N
+info: lean/FoldAssembly.lean:38:0: FamilyJ.eventual_of_rows {P R S : Rat → Rat} {D : Rat → Rat → Rat} (c : FoldRows.Rows P D R S) (N : Nat)
+  (large : FoldEnvelope.cap (FoldBinary.cutoff FoldChart.J_budget) < N) :
+  ∃ E U G,
+    2 ^ E < N ∧
+      10000 ^ 2 * U ^ 2 < 25049 ^ 2 * E ∧
+        IntervalCut.IsIndicator G ∧ IntervalCut.Supported N G ∧ IntervalCut.APFree G ∧ N ≤ 2 ^ U * IntervalCut.total G N
+info: lean/FoldAssembly.lean:39:0: 'FamilyJ.family_of_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAssembly.lean:40:0: 'FamilyJ.family_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAssembly.lean:41:0: 'FamilyJ.everyLength_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAssembly.lean:42:0: 'FamilyJ.eventual_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [42/59] Replayed FoldLocal
+info: lean/FoldLocal.lean:29:0: 'FoldLocal.ord_residual_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldLocal.lean:30:0: 'FoldLocal.ordinary_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldLocal.lean:31:0: 'FoldLocal.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldLocal.lean:32:0: 'FoldLocal.family_of_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [43/59] Replayed FoldSeparation
+info: lean/FoldSeparation.lean:107:0: 'FoldSeparation.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSeparation.lean:108:0: 'FoldSeparation.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSeparation.lean:109:0: 'FoldSeparation.common_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [44/59] Replayed FoldAngle
+info: lean/FoldAngle.lean:84:0: 'FoldAngle.sheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAngle.lean:85:0: 'FoldAngle.angular_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [45/59] Replayed FoldOuter
+info: lean/FoldOuter.lean:94:0: 'FoldOuter.restricted_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:95:0: 'FoldOuter.split_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:96:0: 'FoldOuter.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:97:0: 'FoldOuter.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:98:0: 'FoldOuter.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [46/59] Replayed FoldMonotone
+info: lean/FoldMonotone.lean:73:0: 'FoldMonotone.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMonotone.lean:74:0: 'FoldMonotone.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMonotone.lean:75:0: 'FoldMonotone.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [47/59] Replayed FoldRect
+info: lean/FoldRect.lean:101:0: 'FoldRect.sheet_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRect.lean:102:0: 'FoldRect.cash_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [48/59] Replayed FoldTile
+info: lean/FoldTile.lean:105:0: 'FoldTile.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTile.lean:106:0: 'FoldTile.grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTile.lean:107:0: 'FoldTile.one_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [49/59] Replayed FoldFinite
+info: lean/FoldFinite.lean:80:0: 'FoldFinite.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinite.lean:81:0: 'FoldFinite.family_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinite.lean:82:0: 'FoldFinite.everyLength_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinite.lean:83:0: 'FoldFinite.eventual_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [50/59] Replayed FoldPenalty
+info: lean/FoldPenalty.lean:76:0: 'FoldPenalty.pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPenalty.lean:77:0: 'FoldPenalty.post' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPenalty.lean:78:0: 'FoldPenalty.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPenalty.lean:79:0: 'FoldPenalty.subtract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/59] Replayed FoldCharges
+info: lean/FoldCharges.lean:81:0: 'FoldCharges.charge_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCharges.lean:82:0: 'FoldCharges.charge_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCharges.lean:83:0: 'FoldCharges.charge_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [52/59] Replayed FoldFunding
+info: lean/FoldFunding.lean:114:0: 'FoldFunding.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFunding.lean:115:0: 'FoldFunding.fund' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/59] Replayed FoldPieces
+info: lean/FoldPieces.lean:129:0: 'FoldPieces.low_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPieces.lean:130:0: 'FoldPieces.low_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPieces.lean:131:0: 'FoldPieces.high_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPieces.lean:132:0: 'FoldPieces.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [54/59] Replayed FoldCurve
+info: lean/FoldCurve.lean:82:0: 'FoldCurve.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [55/59] Replayed FoldIntegral
+info: lean/FoldIntegral.lean:75:0: 'FoldIntegral.lower_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldIntegral.lean:76:0: 'FoldIntegral.sheet_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldIntegral.lean:77:0: 'FoldIntegral.angular_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [56/59] Replayed FoldSmall
+info: lean/FoldSmall.lean:58:0: 'FoldSmall.receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [57/59] Replayed FoldShort
+info: lean/FoldShort.lean:191:0: 'FoldShort.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShort.lean:192:0: 'FoldShort.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [58/59] Replayed FoldFinish
+info: lean/FoldFinish.lean:91:0: 'FoldFinish.angular_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinish.lean:92:0: 'FoldFinish.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinish.lean:93:0: 'FoldFinish.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/59] Replayed FamilyJ
+info: lean/FamilyJ.lean:23:0: familyJ : FoldEnvelope.Family J_budget
+info: lean/FamilyJ.lean:24:0: everyLength (N : Nat) (hn : 0 < N) :
+  ∃ t G,
+    0 < t ∧
+      N ≤ FoldEnvelope.cap t ∧
+        (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+          IsIndicator G ∧ Supported N G ∧ APFree G ∧ N ≤ 204 * J_budget * t * 2 ^ (80 * s * t) * total G N
+info: lean/FamilyJ.lean:25:0: eventual (N : Nat) (large : FoldEnvelope.cap (FoldBinary.cutoff J_budget) < N) :
+  ∃ E U G,
+    2 ^ E < N ∧ 10000 ^ 2 * U ^ 2 < 25049 ^ 2 * E ∧ IsIndicator G ∧ Supported N G ∧ APFree G ∧ N ≤ 2 ^ U * total G N
+info: lean/FamilyJ.lean:26:0: 'familyJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FamilyJ.lean:27:0: 'everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FamilyJ.lean:28:0: 'eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (59 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, familyJ, everyLength, eventual, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from FamilyJ
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator exit code: 0

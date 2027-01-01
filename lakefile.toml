@@ -1,0 +1,13 @@
+name = "folded_seam_25049"
+version = "1.1.0"
+defaultTargets = ["FoldedSeam"]
+
+[[lean_lib]]
+name = "FoldedSeam"
+srcDir = "lean"
+globs = ["BinaryBound", "CheckFold", "CheckInteger", "CheckOdd", "CheckPrimitive", "CheckRelease", "Cut", "Envelope", "FamilyJ", "FoldAll", "FoldAngle", "FoldAssembly", "FoldAverage", "FoldBand", "FoldBranch", "FoldCell", "FoldCellCheck", "FoldCellSpec", "FoldCharges", "FoldChart", "FoldConcave", "FoldCount", "FoldCurve", "FoldDiscrepancy", "FoldFinish", "FoldFinite", "FoldFunding", "FoldGate", "FoldGrid", "FoldGridSum", "FoldIntegral", "FoldLocal", "FoldLookup", "FoldMass", "FoldMassFormula", "FoldMixed", "FoldMonotone", "FoldOrdinary", "FoldOuter", "FoldPay", "FoldPayCheck", "FoldPayNeg", "FoldPayPivot", "FoldPayScore", "FoldPenalty", "FoldPieces", "FoldPrimitive", "FoldProbe", "FoldProduct", "FoldRat", "FoldRect", "FoldRows", "FoldScale", "FoldScore", "FoldSeparation", "FoldShear", "FoldShort", "FoldSigned", "FoldSmall", "FoldSpline", "FoldTable", "FoldTableBridge", "FoldTableOrd", "FoldTile", "FoldWitness", "HeightBins", "LeastColumn", "OddTransfer", "Transfer"]
+
+[[lean_lib]]
+name = "Challenge"
+srcDir = "comparator"
+globs = ["Challenge", "ChallengeNegative", "StatementChallenge", "StatementMatch", "StatementMatchNegative"]
