@@ -44,8 +44,8 @@ On a disposable copy, use Bash, GNU coreutils and Python 3.12 (standard library)
 On branch `v1.1.0-family-j`, `SHA256SUMS` and its RFC 3161 timestamp `SHA256SUMS.tsr` are the
 v1.0.2 manifest, kept unchanged as a historical record. Five files changed for v1.1.0
 (`README.md`, `STATEMENT.md`, `SCOPE.md`, `CITATION.cff`, `.zenodo.json`), so checking that
-manifest on this branch reports those five as changed. The manifest for the v1.1.0 tree is
-`SHA256SUMS-v1.1.0`; check it with `sha256sum -c SHA256SUMS-v1.1.0`. It is not timestamped.
+manifest on this branch reports those five as changed. On this branch `SHA256SUMS` has been regenerated for the v1.1.0 tree; it is not
+timestamped, and `SHA256SUMS.tsr` timestamps the v1.0.2 manifest only.
     bash replay-exact.sh
 
 Alternatively, from exact/ run:
