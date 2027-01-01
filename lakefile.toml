@@ -1,5 +1,5 @@
 name = "folded_seam_25049"
-version = "1.1.0"
+version = "1.1.1"
 defaultTargets = ["FoldedSeam"]
 
 [[lean_lib]]
@@ -10,4 +10,4 @@ globs = ["BinaryBound", "CheckFold", "CheckInteger", "CheckOdd", "CheckPrimitive
 [[lean_lib]]
 name = "Challenge"
 srcDir = "comparator"
-globs = ["Challenge", "ChallengeNegative", "StatementChallenge", "StatementMatch", "StatementMatchNegative"]
+globs = ["Challenge", "ChallengeNegative", "StatementChallenge", "StatementMatch"]

@@ -1,6 +1,10 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
 # SPDX-License-Identifier: Apache-2.0
 # v1.1.0 released: tag v1.1.0 at commit 6e6e92747b11eb66cd2e6d3a475e017f3a282f79, DOI 10.5281/zenodo.25855211.
+# v1.1.1 adds only the self-contained Palomar Challenge (comparator/Challenge.lean, which imports
+# nothing and copies the definitions used by the three statements), its negative control, the
+# definitional bridge comparator/PalomarBridge.lean and their logs. The Lean proofs are unchanged from v1.1.0.
+# The Palomar submission commit is the commit tagged v1.1.1.
 version: v0.4
 project:
   name: 'A folded seam for progression-free sets of integers: Lean 4.35.0 proof of the discrete integer endpoint (C_4c <= 2.5049)'
@@ -54,6 +58,8 @@ sources:
     Self-authored unrefereed preprint, revised jointly by OppenGrok and ChatGPT Dot.
     Released as v1.1.0, DOI 10.5281/zenodo.25855211
     (https://github.com/0thernes/erdos142-folded-seam-25049/releases/tag/v1.1.0).
+    v1.1.1 adds only the self-contained Palomar Challenge and its checks; the
+    preprint and the Lean proofs are those of v1.1.0.
 - title: 'Optimization constants in mathematics, constant 4c (Behrend constant for three-term progression-free sets)'
   authors:
   - Terence Tao
@@ -107,6 +113,14 @@ review:
     Not externally peer reviewed. The statement-matching check in
     comparator/StatementMatch.lean confirms that the three proved theorems have
     exactly the challenge statements, and replay-family-j.sh enforces the axiom
-    allowlist. STATEMENT-REVIEW.md records the statement-fidelity review and
+    allowlist. In v1.1.1 the Palomar Challenge comparator/Challenge.lean is
+    self-contained: it imports nothing, so its import closure is Lean core only,
+    and it copies the definitions used by familyJ, everyLength and eventual.
+    Comparator, with comparator.json, accepts FamilyJ against this Challenge.
+    comparator/PalomarBridge.lean checks that each copied definition is
+    definitionally equal to the project definition, and that each Challenge
+    statement is the type of the proved theorem. The negative control
+    comparator/ChallengeNegative.lean, with 25048 in place of 25049, is rejected
+    by Comparator. See replay-palomar-challenge.sh and checks/palomar-v1.1.1/. STATEMENT-REVIEW.md records the statement-fidelity review and
     ChatGPT Dot's independent adversarial verdict, accept with corrections, with
     the corrections applied.

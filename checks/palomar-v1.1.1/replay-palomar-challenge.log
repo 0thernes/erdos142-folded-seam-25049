@@ -1,0 +1,48 @@
+# replay-palomar-challenge.sh  2027-01-01T02:01:08Z
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+## lake build
+lake build: OK
+## Challenge import closure: lean --deps comparator/Challenge.lean (must be Lean core only)
+/home/box/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/Init.olean
+/home/box/.elan/toolchains/leanprover--lean4---v4.35.0/lib/lean/Init.olean
+import closure: Lean core (Init) only
+Challenge.lean has no import line
+## copied definitions: Challenge, ChallengeNegative and the PalomarCopy block of PalomarBridge must be identical
+copied definition blocks identical
+## definitional bridge: lake env lean comparator/PalomarBridge.lean
+'bridge_total' does not depend on any axioms
+'bridge_Family' does not depend on any axioms
+'bridge_J_budget' does not depend on any axioms
+'bridge_familyJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge: accepted
+## comparator sandbox: bwrap shim with tmpfs /run enabled
+## comparator, Palomar config: lake comparator --config comparator.json
+# config:
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FamilyJ",
+  "theorem_names": ["familyJ", "everyLength", "eventual"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, familyJ, everyLength, eventual, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from FamilyJ
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+comparator: accepted (exit 0), sandboxed
+## negative control: lake comparator --config comparator-negative.json (must reject 'eventual')
+# config:
+{
+  "challenge_module": "ChallengeNegative",
+  "solution_module": "FamilyJ",
+  "theorem_names": ["familyJ", "everyLength", "eventual"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
+Build completed successfully (59 jobs).
+error: Challenge and solution theorem statement do not match: 'eventual'
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, familyJ, everyLength, eventual, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from FamilyJ
+negative control: rejected with a statement mismatch on eventual, as expected
+## v1.1.0 statement-matching replay: replay-family-j.sh
+RESULT: PASS
+RESULT: PASS

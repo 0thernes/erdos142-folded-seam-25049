@@ -1,0 +1,21 @@
+comparator/PalomarBridge.lean:53:5: warning: Ambiguous namespace `C4cHeight`: it is interpreted as `_root_.PalomarCopy.C4cHeight` because this `open` occurs inside `namespace PalomarCopy.FoldAll`, while `_root_.C4cHeight` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.PalomarCopy.C4cHeight`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+comparator/PalomarBridge.lean:72:5: warning: Ambiguous namespace `IntervalCut`: it is interpreted as `_root_.PalomarCopy.IntervalCut` because this `open` occurs inside `namespace PalomarCopy.FoldEnvelope`, while `_root_.IntervalCut` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.PalomarCopy.IntervalCut`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+comparator/PalomarBridge.lean:73:5: warning: Ambiguous namespace `FoldScale`: it is interpreted as `_root_.PalomarCopy.FoldScale` because this `open` occurs inside `namespace PalomarCopy.FoldEnvelope`, while `_root_.FoldScale` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.PalomarCopy.FoldScale`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+comparator/PalomarBridge.lean:98:5: warning: Ambiguous namespace `FoldScale`: it is interpreted as `_root_.PalomarCopy.FoldScale` because this `open` occurs inside `namespace PalomarCopy.FoldBinary`, while `_root_.FoldScale` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.PalomarCopy.FoldScale`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+comparator/PalomarBridge.lean:106:5: warning: Ambiguous namespace `FoldScale`: it is interpreted as `_root_.PalomarCopy.FoldScale` because this `open` occurs inside `namespace PalomarCopy.FoldChart`, while `_root_.FoldScale` is silently not opened. Specify the namespace unambiguously, e.g. `_root_.PalomarCopy.FoldScale`. The warning can sometimes also be addressed by moving the `open` outside of the surrounding `namespace`.
+
+Note: This linter can be disabled with `set_option linter.ambiguousOpen false`
+'bridge_total' does not depend on any axioms
+'bridge_Family' does not depend on any axioms
+'bridge_J_budget' does not depend on any axioms
+'bridge_familyJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bridge_eventual' depends on axioms: [propext, Classical.choice, Quot.sound]

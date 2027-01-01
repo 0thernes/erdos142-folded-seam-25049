@@ -89,6 +89,41 @@ the axioms. Expected: the three `example`s succeed, and each theorem depends onl
 `propext`, `Classical.choice` and `Quot.sound`. `comparator/StatementMatchNegative.lean`
 asks for `eventual` with 25048 in place of 25049 and must fail with a type mismatch.
 
+## Palomar Challenge (v1.1.1)
+
+v1.1.1 adds only the Palomar Challenge and its checks. The Lean proofs, the preprint
+and the mathematical claims are those of v1.1.0 (DOI 10.5281/zenodo.25855211).
+
+`comparator/Challenge.lean` is the self-contained Challenge for Palomar. It imports
+nothing, so its import closure is Lean core only. It copies, verbatim and in the same
+namespaces, the definitions used to state the three theorems: `IntervalCut.total`,
+`IsIndicator`, `Supported`, `APFree`, `C4cHeight.largeDefect`, `FoldAll.Pays`,
+`FoldScale.s`, `FoldScale.Q`, `FoldEnvelope.cap`, `FoldEnvelope.Family`,
+`FoldBinary.cutoff`, `FoldChart.J0`, `FoldChart.A_star` and `FoldChart.J_budget`.
+It then states `familyJ`, `everyLength` and `eventual` exactly as in `lean/FamilyJ.lean`,
+with `sorry`. `comparator.json` compares `Challenge` with the Solution module `FamilyJ`.
+
+To replay:
+
+    COMPARATOR_BWRAP_TMPFS_RUN=1 bash replay-palomar-challenge.sh
+
+Omit `COMPARATOR_BWRAP_TMPFS_RUN=1` where bubblewrap can create `/run/user`. Expected:
+`lake build` succeeds; the Challenge import closure is Lean core only; the copied
+definition blocks of `Challenge.lean`, `ChallengeNegative.lean` and `PalomarBridge.lean`
+are identical; the definitional bridge `comparator/PalomarBridge.lean` is accepted;
+Comparator accepts the Solution against `comparator.json` in its sandbox; the negative
+control `comparator-negative.json` (Challenge `ChallengeNegative`, 25048 in place of
+25049) is rejected with a statement mismatch on `eventual`; `replay-family-j.sh` passes;
+last line `RESULT: PASS`. Recorded run: `checks/palomar-v1.1.1/replay-palomar-challenge.log`.
+
+The bridge is needed because the Challenge and the project define constants with the
+same names, so they cannot be imported together. `PalomarBridge.lean` repeats the copied
+definitions under `PalomarCopy` and proves each copied definition equal to the project
+definition by unfolding the named constants with `delta` and closing with `rfl`, and
+proves each Challenge statement from the proved theorem by transporting it along those
+equalities. Comparator itself also checks that every declaration used in the Challenge
+statements agrees with the Solution.
+
 Lean 4.35.0 also ships Comparator as `lake comparator`. It was run with
 `lake comparator --inadvisably-no-sandbox --config comparator.json`, because the
 bubblewrap sandbox could not start in the build environment, and it accepted the
