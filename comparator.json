@@ -1,0 +1,6 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "FamilyJ",
+  "theorem_names": ["familyJ", "everyLength", "eventual"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

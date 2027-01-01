@@ -1,0 +1,28 @@
+# Axiom audit, Family J root theorems
+# Command: lake env lean comparator/StatementMatch.lean
+# Date: 2027-01-01 00:28 GMT
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+# Toolchain file:
+leanprover/lean4:v4.35.0
+
+familyJ : FoldEnvelope.Family FoldChart.J_budget
+everyLength : ∀ (N : Nat),
+  0 < N →
+    ∃ t G,
+      0 < t ∧
+        N ≤ FoldEnvelope.cap t ∧
+          (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+            IntervalCut.IsIndicator G ∧
+              IntervalCut.Supported N G ∧
+                IntervalCut.APFree G ∧
+                  N ≤ 204 * FoldChart.J_budget * t * 2 ^ (80 * FoldScale.s * t) * IntervalCut.total G N
+eventual : ∀ (N : Nat),
+  FoldEnvelope.cap (FoldBinary.cutoff FoldChart.J_budget) < N →
+    ∃ E U G,
+      2 ^ E < N ∧
+        10000 ^ 2 * U ^ 2 < 25049 ^ 2 * E ∧
+          IntervalCut.IsIndicator G ∧
+            IntervalCut.Supported N G ∧ IntervalCut.APFree G ∧ N ≤ 2 ^ U * IntervalCut.total G N
+'familyJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+'eventual' depends on axioms: [propext, Classical.choice, Quot.sound]

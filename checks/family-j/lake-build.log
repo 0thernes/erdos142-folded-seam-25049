@@ -1,0 +1,796 @@
+ℹ [2/71] Built LeastColumn (1.2s)
+info: lean/LeastColumn.lean:121:0: 'LeastColumn.first_failure' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:122:0: 'LeastColumn.divide_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:123:0: 'LeastColumn.cancel_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:124:0: 'LeastColumn.earlier' depends on axioms: [propext]
+info: lean/LeastColumn.lean:125:0: 'LeastColumn.residue_endpoints' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:126:0: 'LeastColumn.divisibility_gap' depends on axioms: [propext, Quot.sound]
+info: lean/LeastColumn.lean:127:0: 'LeastColumn.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:128:0: 'LeastColumn.shifted_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/LeastColumn.lean:129:0: 'LeastColumn.least_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/71] Built FoldGate (1.0s)
+info: lean/FoldGate.lean:46:0: 'FoldGate.smallPower' does not depend on any axioms
+info: lean/FoldGate.lean:47:0: 'FoldGate.overhead' does not depend on any axioms
+info: lean/FoldGate.lean:48:0: 'FoldGate.lossRatio' does not depend on any axioms
+info: lean/FoldGate.lean:49:0: 'FoldGate.strictGate' does not depend on any axioms
+info: lean/FoldGate.lean:50:0: 'FoldGate.below' does not depend on any axioms
+info: lean/FoldGate.lean:51:0: 'FoldGate.separatingColumn' depends on axioms: [propext, Quot.sound]
+info: lean/FoldGate.lean:52:0: 'FoldGate.separationNumerator' depends on axioms: [propext]
+info: lean/FoldGate.lean:53:0: 'FoldGate.binExclusion' depends on axioms: [propext, Quot.sound]
+ℹ [4/71] Built FoldGrid (847ms)
+info: lean/FoldGrid.lean:58:0: 'FoldGrid.multipleEarlier' depends on axioms: [propext]
+info: lean/FoldGrid.lean:59:0: 'FoldGrid.pivotRemainder' depends on axioms: [propext, Quot.sound]
+info: lean/FoldGrid.lean:60:0: 'FoldGrid.diagonalNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldGrid.lean:61:0: 'FoldGrid.gapAtPivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldGrid.lean:62:0: 'FoldGrid.buildBase' depends on axioms: [propext]
+ℹ [5/71] Built Cut (2.2s)
+info: lean/Cut.lean:172:0: 'IntervalCut.odd_base_adjustment' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:174:0: 'IntervalCut.total_blocks' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:175:0: 'IntervalCut.average_witness' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:176:0: 'IntervalCut.cut_apfree' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:177:0: 'IntervalCut.slice' depends on axioms: [propext, Quot.sound]
+info: lean/Cut.lean:178:0: 'IntervalCut.cube_slice' depends on axioms: [propext, Quot.sound]
+ℹ [6/71] Built HeightBins (2.2s)
+info: lean/HeightBins.lean:216:0: 'C4cHeight.same_bin_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:217:0: 'C4cHeight.same_bin_second_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:218:0: 'C4cHeight.same_bin_excludes_large_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:219:0: 'C4cHeight.height_layer_ap_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:220:0: 'C4cHeight.height_layer_ap_free_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/HeightBins.lean:221:0: 'C4cHeight.totalCounts_cons_mono' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:222:0: 'C4cHeight.totalCounts_cons_covered' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:223:0: 'C4cHeight.covered_length_le_total' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:224:0: 'C4cHeight.totalCounts_le_cap' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:225:0: 'C4cHeight.exists_max_count' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:226:0: 'C4cHeight.finite_bin_average' depends on axioms: [propext, Quot.sound]
+info: lean/HeightBins.lean:227:0: 'C4cHeight.count_bin_map_filter' depends on axioms: [propext]
+info: lean/HeightBins.lean:228:0: 'C4cHeight.height_bin_average' depends on axioms: [propext, Quot.sound]
+ℹ [7/71] Built FoldScore (2.8s)
+info: lean/FoldScore.lean:274:0: 'FoldScore.sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:275:0: 'FoldScore.sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:276:0: 'FoldScore.radix_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:277:0: 'FoldScore.digit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:278:0: 'FoldScore.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:279:0: 'FoldScore.quadratic_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:280:0: 'FoldScore.digit_defect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:281:0: 'FoldScore.nonnegative_digit_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:282:0: 'FoldScore.gap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:283:0: 'FoldScore.wrap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:284:0: 'FoldScore.score_defect_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:285:0: 'FoldScore.stopped_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:286:0: 'FoldScore.stopped_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:287:0: 'FoldScore.nonnegative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:288:0: 'FoldScore.nonnegative_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:289:0: 'FoldScore.prefix_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:290:0: 'FoldScore.paid_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:292:0: 'FoldScore.shift_eighth' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScore.lean:293:0: 'FoldScore.full_wrap_prefix_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:294:0: 'FoldScore.full_gap_prefix_stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldScore.lean:295:0: 'FoldScore.no_stop_gap_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8/71] Built Transfer (865ms)
+info: lean/Transfer.lean:137:0: 'FiniteTransfer.find_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:138:0: 'FiniteTransfer.layer_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:139:0: 'FiniteTransfer.length_labels' depends on axioms: [propext, Quot.sound]
+info: lean/Transfer.lean:140:0: 'FiniteTransfer.count_labels' depends on axioms: [propext]
+info: lean/Transfer.lean:141:0: 'FiniteTransfer.covered' depends on axioms: [propext, Quot.sound]
+info: lean/Transfer.lean:142:0: 'FiniteTransfer.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Transfer.lean:173:0: 'FiniteTransfer.bounded_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9/71] Built FoldSigned (3.0s)
+info: lean/FoldSigned.lean:130:0: 'FoldSigned.signedFloorCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:131:0: 'FoldSigned.signedCommonThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:132:0: 'FoldSigned.halfSumUnique' depends on axioms: [propext, Quot.sound]
+info: lean/FoldSigned.lean:133:0: 'FoldSigned.forcedAllLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:134:0: 'FoldSigned.lowPropagation' depends on axioms: [propext, Quot.sound]
+info: lean/FoldSigned.lean:135:0: 'FoldSigned.freshNegativeSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:136:0: 'FoldSigned.terminalInterval' depends on axioms: [propext, Quot.sound]
+info: lean/FoldSigned.lean:138:0: 'FoldSigned.activatedSeamMidpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:139:0: 'FoldSigned.activatedSeamEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:140:0: 'FoldSigned.activatedNextOrdinaryPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:141:0: 'FoldSigned.terminalNarrowInterval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSigned.lean:143:0: 'FoldSigned.ordinaryWidth' depends on axioms: [propext, Quot.sound]
+info: lean/FoldSigned.lean:144:0: 'FoldSigned.clippedCapWidth' depends on axioms: [propext, Quot.sound]
+ℹ [10/71] Built FoldShear (3.0s)
+info: lean/FoldShear.lean:125:0: 'FoldShear.negative_u_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:126:0: 'FoldShear.clipped_signed_sum' depends on axioms: [propext, Quot.sound]
+info: lean/FoldShear.lean:127:0: 'FoldShear.negative_u_opposite_sheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:128:0: 'FoldShear.equal_u_same_endpoint_sheet' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:129:0: 'FoldShear.raw_seam_sum' depends on axioms: [propext, Quot.sound]
+info: lean/FoldShear.lean:130:0: 'FoldShear.seam_shear_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:131:0: 'FoldShear.raw_parent_sum' depends on axioms: [propext, Quot.sound]
+info: lean/FoldShear.lean:132:0: 'FoldShear.full_shear_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:133:0: 'FoldShear.phase_sum_after_shear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:134:0: 'FoldShear.fresh_raw_zero' depends on axioms: [propext, Quot.sound]
+info: lean/FoldShear.lean:135:0: 'FoldShear.inherited_raw_zero' depends on axioms: [propext, Quot.sound]
+info: lean/FoldShear.lean:136:0: 'FoldShear.common_threshold_branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShear.lean:137:0: 'FoldShear.inherited_all_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [11/71] Built FoldPrimitive (1.1s)
+info: lean/FoldPrimitive.lean:124:0: 'FoldPrimitive.zero_width' depends on axioms: [propext]
+info: lean/FoldPrimitive.lean:125:0: 'FoldPrimitive.split_error1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:126:0: 'FoldPrimitive.split_error2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:127:0: 'FoldPrimitive.split_error3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:128:0: 'FoldPrimitive.prefix_ext' depends on axioms: [propext]
+info: lean/FoldPrimitive.lean:129:0: 'FoldPrimitive.split_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:130:0: 'FoldPrimitive.left_zero_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:131:0: 'FoldPrimitive.right_zero_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:132:0: 'FoldPrimitive.nonnegative_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPrimitive.lean:133:0: 'FoldPrimitive.advance_append' does not depend on any axioms
+info: lean/FoldPrimitive.lean:134:0: 'FoldPrimitive.split_in_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [12/71] Built CheckPrimitive (268ms)
+info: lean/CheckPrimitive.lean:6:0: FoldPrimitive.zero_width (s : FoldPrimitive.Prefix) (y z : Int) : FoldPrimitive.step s 0 y z = s
+info: lean/CheckPrimitive.lean:7:0: FoldPrimitive.split_error1 (s : FoldPrimitive.Prefix) (u v y t z : Int) :
+  (FoldPrimitive.step (FoldPrimitive.step s u y t) v t z).S1 - (FoldPrimitive.step s (u + v) y z).S1 =
+    FoldPrimitive.residual u v y t z
+info: lean/CheckPrimitive.lean:8:0: FoldPrimitive.split_error2 (s : FoldPrimitive.Prefix) (u v y t z : Int) :
+  (FoldPrimitive.step (FoldPrimitive.step s u y t) v t z).S2 - (FoldPrimitive.step s (u + v) y z).S2 =
+    (u + 2 * v) * FoldPrimitive.residual u v y t z
+info: lean/CheckPrimitive.lean:9:0: FoldPrimitive.split_error3 (s : FoldPrimitive.Prefix) (u v y t z : Int) :
+  (FoldPrimitive.step (FoldPrimitive.step s u y t) v t z).S3 - (FoldPrimitive.step s (u + v) y z).S3 =
+    (u ^ 2 + 3 * u * v + 3 * v ^ 2) * FoldPrimitive.residual u v y t z
+info: lean/CheckPrimitive.lean:10:0: FoldPrimitive.prefix_ext (s t : FoldPrimitive.Prefix) (h1 : s.S1 = t.S1) (h2 : s.S2 = t.S2) (h3 : s.S3 = t.S3) : s = t
+info: lean/CheckPrimitive.lean:11:0: FoldPrimitive.split_exact (s : FoldPrimitive.Prefix) (u v y t z : Int) (ht : (u + v) * t = v * y + u * z) :
+  FoldPrimitive.step (FoldPrimitive.step s u y t) v t z = FoldPrimitive.step s (u + v) y z
+info: lean/CheckPrimitive.lean:12:0: FoldPrimitive.left_zero_interpolation {v y t z : Int} (hv : v ≠ 0) (ht : (0 + v) * t = v * y + 0 * z) : t = y
+info: lean/CheckPrimitive.lean:13:0: FoldPrimitive.right_zero_interpolation {u y t z : Int} (hu : u ≠ 0) (ht : (u + 0) * t = 0 * y + u * z) : t = z
+info: lean/CheckPrimitive.lean:14:0: FoldPrimitive.nonnegative_step (s : FoldPrimitive.Prefix) (w y z : Int) (hw : 0 ≤ w) (hy : 0 ≤ y) (hz : 0 ≤ z)
+  (hs1 : 0 ≤ s.S1) (hs2 : 0 ≤ s.S2) :
+  s.S1 ≤ (FoldPrimitive.step s w y z).S1 ∧
+    s.S2 ≤ (FoldPrimitive.step s w y z).S2 ∧ s.S3 ≤ (FoldPrimitive.step s w y z).S3
+info: lean/CheckPrimitive.lean:15:0: FoldPrimitive.advance_append (s : FoldPrimitive.Prefix) (xs ys : List (Int × Int × Int)) :
+  FoldPrimitive.advance s (xs ++ ys) = FoldPrimitive.advance (FoldPrimitive.advance s xs) ys
+info: lean/CheckPrimitive.lean:16:0: FoldPrimitive.split_in_list (s : FoldPrimitive.Prefix) (before after : List (Int × Int × Int)) (u v y t z : Int)
+  (ht : (u + v) * t = v * y + u * z) :
+  FoldPrimitive.advance s (before ++ (u, y, t) :: (v, t, z) :: after) =
+    FoldPrimitive.advance s (before ++ (u + v, y, z) :: after)
+ℹ [13/71] Built FoldAll (444ms)
+info: lean/FoldAll.lean:96:0: 'FoldAll.finiteSelection' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAll.lean:97:0: 'FoldAll.rate51' does not depend on any axioms
+info: lean/FoldAll.lean:98:0: 'FoldAll.rateAmplify' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAll.lean:99:0: 'FoldAll.coefficient' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAll.lean:100:0: 'FoldAll.allNEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [14/71] Built FoldScale (511ms)
+info: lean/FoldScale.lean:108:0: 'FoldScale.B_odd' does not depend on any axioms
+info: lean/FoldScale.lean:109:0: 'FoldScale.bernoulli' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:110:0: 'FoldScale.doublingChunk' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:111:0: 'FoldScale.symbolicMargin' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:112:0: 'FoldScale.millionMargin' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:113:0: 'FoldScale.Q_odd' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:114:0: 'FoldScale.Q_square' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:115:0: 'FoldScale.capacity' depends on axioms: [propext, Quot.sound]
+info: lean/FoldScale.lean:116:0: 'FoldScale.endpoint' depends on axioms: [propext, Quot.sound]
+ℹ [15/71] Built FoldAverage (498ms)
+info: lean/FoldAverage.lean:189:0: 'FoldAverage.boundedKeys' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:190:0: 'FoldAverage.endpointBounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAverage.lean:191:0: 'FoldAverage.total_mul_left' depends on axioms: [propext]
+info: lean/FoldAverage.lean:192:0: 'FoldAverage.independentBlockHits' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:193:0: 'FoldAverage.rotationTotal' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:194:0: 'FoldAverage.eighthShiftTotal' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:195:0: 'FoldAverage.total_add_pointwise' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:196:0: 'FoldAverage.swapTotals' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:197:0: 'FoldAverage.constantTotal' depends on axioms: [propext]
+info: lean/FoldAverage.lean:198:0: 'FoldAverage.parentAverage' depends on axioms: [propext, Quot.sound]
+info: lean/FoldAverage.lean:199:0: 'FoldAverage.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [16/71] Built OddTransfer (353ms)
+info: lean/OddTransfer.lean:70:0: 'OddTransfer.oddGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/OddTransfer.lean:71:0: 'OddTransfer.rowsLower' depends on axioms: [propext, Quot.sound]
+info: lean/OddTransfer.lean:72:0: 'OddTransfer.averageLower' depends on axioms: [propext, Quot.sound]
+info: lean/OddTransfer.lean:73:0: 'OddTransfer.acceptedEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [17/71] Built CheckInteger (374ms)
+info: lean/CheckInteger.lean:9:0: FoldAll.finiteSelection {N : Nat} (f : Nat → Nat) (hf : IntervalCut.IsIndicator f) (hs : IntervalCut.Supported N f)
+  (H : Nat → Int) (w : Int) (hw : 0 < w) (pay : FoldAll.Pays N f H w) (bs : List Int) (hbs : bs ≠ [])
+  (cov : ∀ (i : Nat), i < N → f i = 1 → C4cHeight.bin w (H i) ∈ bs) :
+  ∃ g,
+    IntervalCut.IsIndicator g ∧
+      IntervalCut.Supported N g ∧ IntervalCut.APFree g ∧ IntervalCut.total f N ≤ bs.length * IntervalCut.total g N
+info: lean/CheckInteger.lean:10:0: FoldAll.rate51 : 100000 ^ 51 < 2 ^ 40 * 58063 ^ 51
+info: lean/CheckInteger.lean:11:0: FoldAll.rateAmplify (k t : Nat) : 100000 ^ (k * (51 * t)) ≤ 58063 ^ (k * (51 * t)) * 2 ^ (40 * k * t)
+info: lean/CheckInteger.lean:12:0: FoldAll.coefficient (B k t : Nat) :
+  B * (51 * t) * (2 ^ (20 * k * t)) ^ 2 * 2 ^ (40 * k * t) = 51 * B * t * 2 ^ (80 * k * t)
+info: lean/CheckInteger.lean:13:0: FoldAll.allNEndpoint {N k t B : Nat} (_hN : 0 < N) (_ht : 1 ≤ t) (_hk : 0 < k) (_hcap : N ≤ 2 ^ (1020 * k ^ 2 * t ^ 2))
+  (f : Nat → Nat) (hf : IntervalCut.IsIndicator f) (hs : IntervalCut.Supported N f) (H : Nat → Int) (w : Int)
+  (hw : 0 < w) (pay : FoldAll.Pays N f H w) (bs : List Int) (hbs : bs ≠ [])
+  (cov : ∀ (i : Nat), i < N → f i = 1 → C4cHeight.bin w (H i) ∈ bs)
+  (hkeys : bs.length ≤ B * (51 * t) * (2 ^ (20 * k * t)) ^ 2)
+  (hcount : N * 58063 ^ (k * (51 * t)) ≤ IntervalCut.total f N * 100000 ^ (k * (51 * t))) :
+  ∃ g,
+    IntervalCut.IsIndicator g ∧
+      IntervalCut.Supported N g ∧ IntervalCut.APFree g ∧ N ≤ 51 * B * t * 2 ^ (80 * k * t) * IntervalCut.total g N
+info: lean/CheckInteger.lean:14:0: FoldScore.sq_nonneg (x : Int) : 0 ≤ x ^ 2
+info: lean/CheckInteger.lean:15:0: FoldScore.sq_bound (x A : Int) (hlo : -A ≤ x) (hhi : x ≤ A) : x ^ 2 ≤ A ^ 2
+info: lean/CheckInteger.lean:16:0: FoldScore.radix_ge_one (J H : Int) : 1 ≤ FoldScore.radix J H
+info: lean/CheckInteger.lean:17:0: FoldScore.digit_bound {J H T p : Int} (hp0 : 0 ≤ p) (hp : p ≤ H * T) :
+  0 ≤ FoldScore.digit J p ∧ FoldScore.digit J p ≤ (FoldScore.radix J H - 1) * T ^ 2
+info: lean/CheckInteger.lean:18:0: FoldScore.score_bound {J H T : Int} (p : Nat → Int) (k : Nat) (hp : ∀ (i : Nat), i < k → 0 ≤ p i ∧ p i ≤ H * T) :
+  0 ≤ FoldScore.score J H p k ∧ FoldScore.score J H p k ≤ (FoldScore.radix J H ^ k - 1) * T ^ 2
+info: lean/CheckInteger.lean:19:0: FoldScore.quadratic_defect {x y z e : Int} (he : e = x + z - 2 * y) :
+  2 * (x ^ 2 + z ^ 2 - 2 * y ^ 2) = (x - z) ^ 2 + 4 * e * y + e ^ 2
+info: lean/CheckInteger.lean:20:0: FoldScore.digit_defect_identity {J x y z e : Int} (he : e = x + z - 2 * y) :
+  FoldScore.defect (FoldScore.digit J x) (FoldScore.digit J y) (FoldScore.digit J z) =
+    2 * J ^ 2 * ((x - z) ^ 2 + 4 * e * y + e ^ 2)
+info: lean/CheckInteger.lean:21:0: FoldScore.nonnegative_digit_defect {J x y z e : Int} (he : e = x + z - 2 * y) (he0 : 0 ≤ e) (hy : 0 ≤ y) :
+  0 ≤ FoldScore.defect (FoldScore.digit J x) (FoldScore.digit J y) (FoldScore.digit J z)
+info: lean/CheckInteger.lean:22:0: FoldScore.gap_pays {J S x y z : Int} (he : x + z = 2 * y) (hS : 0 ≤ S) (hgap : S ≤ J * (x - z) ∨ S ≤ J * (z - x)) :
+  2 * S ^ 2 ≤ FoldScore.defect (FoldScore.digit J x) (FoldScore.digit J y) (FoldScore.digit J z)
+info: lean/CheckInteger.lean:23:0: FoldScore.wrap_pays {J H T x y z : Int} (hJ : 1 ≤ J) (hH : 1 ≤ H) (hT : 0 ≤ T) (hy : 0 ≤ y)
+  (he : H * T = x + z - 2 * y) :
+  2 * T ^ 2 ≤ FoldScore.defect (FoldScore.digit J x) (FoldScore.digit J y) (FoldScore.digit J z)
+info: lean/CheckInteger.lean:24:0: FoldScore.score_defect_step (J H : Int) (pX pY pZ : Nat → Int) (k : Nat) :
+  FoldScore.defect (FoldScore.score J H pX (k + 1)) (FoldScore.score J H pY (k + 1)) (FoldScore.score J H pZ (k + 1)) =
+    FoldScore.radix J H *
+        FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k) +
+      FoldScore.defect (FoldScore.digit J (pX k)) (FoldScore.digit J (pY k)) (FoldScore.digit J (pZ k))
+info: lean/CheckInteger.lean:25:0: FoldScore.stopped_step {J H T : Int} (pX pY pZ : Nat → Int) (k : Nat)
+  (hstop :
+    2 * T ^ 2 ≤ FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k))
+  (hx : 0 ≤ pX k ∧ pX k ≤ H * T) (hy : 0 ≤ pY k ∧ pY k ≤ H * T) (hz : 0 ≤ pZ k ∧ pZ k ≤ H * T) :
+  2 * T ^ 2 ≤
+    FoldScore.defect (FoldScore.score J H pX (k + 1)) (FoldScore.score J H pY (k + 1)) (FoldScore.score J H pZ (k + 1))
+info: lean/CheckInteger.lean:26:0: FoldScore.stopped_suffix {J H T : Int} (pX pY pZ : Nat → Int) (k n : Nat)
+  (hstop :
+    2 * T ^ 2 ≤ FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k))
+  (hb :
+    ∀ (i : Nat), k ≤ i → i < k + n → (0 ≤ pX i ∧ pX i ≤ H * T) ∧ (0 ≤ pY i ∧ pY i ≤ H * T) ∧ 0 ≤ pZ i ∧ pZ i ≤ H * T) :
+  2 * T ^ 2 ≤
+    FoldScore.defect (FoldScore.score J H pX (k + n)) (FoldScore.score J H pY (k + n)) (FoldScore.score J H pZ (k + n))
+info: lean/CheckInteger.lean:27:0: FoldScore.nonnegative_step {J H M : Int} (pX pY pZ : Nat → Int) (k : Nat) (hM : 0 ≤ M)
+  (hp : M ≤ FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k))
+  (hd : 0 ≤ FoldScore.defect (FoldScore.digit J (pX k)) (FoldScore.digit J (pY k)) (FoldScore.digit J (pZ k))) :
+  M ≤
+    FoldScore.defect (FoldScore.score J H pX (k + 1)) (FoldScore.score J H pY (k + 1)) (FoldScore.score J H pZ (k + 1))
+info: lean/CheckInteger.lean:28:0: FoldScore.nonnegative_suffix {J H M : Int} (pX pY pZ : Nat → Int) (k n : Nat) (hM : 0 ≤ M)
+  (hp : M ≤ FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k))
+  (hd :
+    ∀ (i : Nat),
+      k ≤ i →
+        i < k + n →
+          0 ≤ FoldScore.defect (FoldScore.digit J (pX i)) (FoldScore.digit J (pY i)) (FoldScore.digit J (pZ i))) :
+  M ≤
+    FoldScore.defect (FoldScore.score J H pX (k + n)) (FoldScore.score J H pY (k + n)) (FoldScore.score J H pZ (k + n))
+info: lean/CheckInteger.lean:29:0: FoldScore.prefix_nonnegative {J H : Int} (pX pY pZ : Nat → Int) (k : Nat)
+  (h : ∀ (i : Nat), i < k → 0 ≤ pY i ∧ 0 ≤ pX i + pZ i - 2 * pY i) :
+  0 ≤ FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k)
+info: lean/CheckInteger.lean:30:0: FoldScore.paid_step {J H M : Int} (pX pY pZ : Nat → Int) (k : Nat)
+  (hp : 0 ≤ FoldScore.defect (FoldScore.score J H pX k) (FoldScore.score J H pY k) (FoldScore.score J H pZ k))
+  (hd : M ≤ FoldScore.defect (FoldScore.digit J (pX k)) (FoldScore.digit J (pY k)) (FoldScore.digit J (pZ k))) :
+  M ≤
+    FoldScore.defect (FoldScore.score J H pX (k + 1)) (FoldScore.score J H pY (k + 1)) (FoldScore.score J H pZ (k + 1))
+info: lean/CheckInteger.lean:31:0: FoldScore.shift_eighth {N s qX qY qZ pX pY pZ : Int} (_hs : 8 * s = N) (hx : pX = qX + s) (hy : pY = qY + s)
+  (hz : pZ = qZ + s) : pX + pZ - 2 * pY = qX + qZ - 2 * qY
+info: lean/CheckInteger.lean:32:0: FoldScore.full_wrap_prefix_stop {J H T : Int} (pX pY pZ : Nat → Int) (k n : Nat) (hJ : 1 ≤ J) (hH : 1 ≤ H) (hT : 0 ≤ T)
+  (hpre : ∀ (i : Nat), i < k → 0 ≤ pY i ∧ 0 ≤ pX i + pZ i - 2 * pY i) (hy : 0 ≤ pY k)
+  (he : H * T = pX k + pZ k - 2 * pY k)
+  (hb :
+    ∀ (i : Nat),
+      k + 1 ≤ i → i < k + 1 + n → (0 ≤ pX i ∧ pX i ≤ H * T) ∧ (0 ≤ pY i ∧ pY i ≤ H * T) ∧ 0 ≤ pZ i ∧ pZ i ≤ H * T) :
+  2 * T ^ 2 ≤
+    FoldScore.defect (FoldScore.score J H pX (k + 1 + n)) (FoldScore.score J H pY (k + 1 + n))
+      (FoldScore.score J H pZ (k + 1 + n))
+info: lean/CheckInteger.lean:33:0: FoldScore.full_gap_prefix_stop {J H T : Int} (pX pY pZ : Nat → Int) (k n : Nat) (hT : 0 ≤ T)
+  (hpre : ∀ (i : Nat), i < k → 0 ≤ pY i ∧ 0 ≤ pX i + pZ i - 2 * pY i) (he : pX k + pZ k = 2 * pY k)
+  (hgap : T ≤ J * (pX k - pZ k) ∨ T ≤ J * (pZ k - pX k))
+  (hb :
+    ∀ (i : Nat),
+      k + 1 ≤ i → i < k + 1 + n → (0 ≤ pX i ∧ pX i ≤ H * T) ∧ (0 ≤ pY i ∧ pY i ≤ H * T) ∧ 0 ≤ pZ i ∧ pZ i ≤ H * T) :
+  2 * T ^ 2 ≤
+    FoldScore.defect (FoldScore.score J H pX (k + 1 + n)) (FoldScore.score J H pY (k + 1 + n))
+      (FoldScore.score J H pZ (k + 1 + n))
+info: lean/CheckInteger.lean:34:0: FoldScore.no_stop_gap_suffix {J H sigma : Int} (pX pY pZ : Nat → Int) (k n : Nat) (hsigma : 0 ≤ sigma)
+  (hpre : ∀ (i : Nat), i < k → 0 ≤ pY i ∧ 0 ≤ pX i + pZ i - 2 * pY i) (he : pX k + pZ k = 2 * pY k)
+  (hgap : sigma ≤ J * (pX k - pZ k) ∨ sigma ≤ J * (pZ k - pX k))
+  (hb : ∀ (i : Nat), k + 1 ≤ i → i < k + 1 + n → 0 ≤ pY i ∧ 0 ≤ pX i + pZ i - 2 * pY i) :
+  2 * sigma ^ 2 ≤
+    FoldScore.defect (FoldScore.score J H pX (k + 1 + n)) (FoldScore.score J H pY (k + 1 + n))
+      (FoldScore.score J H pZ (k + 1 + n))
+info: lean/CheckInteger.lean:35:0: FoldAverage.boundedKeys {L : Nat} {w h : Int} (hw : 0 < w) (hh : 0 ≤ h ∧ h < ↑L * w) :
+  C4cHeight.bin w h ∈ List.map Int.ofNat (List.range L)
+info: lean/CheckInteger.lean:36:0: FoldAverage.endpointBounded {N R k m U A Q : Nat} (hR : 0 < R) (hL : 0 < m * A ^ k * Q ^ 2) (F : Nat → Nat → Nat)
+  (H : Nat → Nat → Int) (w : Int) (hw : 0 < w)
+  (hit : ∀ (i : Nat), i < N → IntervalCut.total (fun s => F s i) (R ^ (k * m)) = U ^ m)
+  (hf : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.IsIndicator (F s))
+  (hs : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.Supported N (F s))
+  (pay : ∀ (s : Nat), s < R ^ (k * m) → FoldAll.Pays N (F s) (H s) w)
+  (rangeH :
+    ∀ (s : Nat), s < R ^ (k * m) → ∀ (i : Nat), i < N → F s i = 1 → 0 ≤ H s i ∧ H s i < ↑(m * A ^ k * Q ^ 2) * w) :
+  ∃ G,
+    IntervalCut.IsIndicator G ∧
+      IntervalCut.Supported N G ∧
+        IntervalCut.APFree G ∧ N * U ^ m ≤ R ^ (k * m) * m * A ^ k * Q ^ 2 * IntervalCut.total G N
+info: lean/CheckInteger.lean:37:0: FoldAverage.total_mul_left (a : Nat) (f : Nat → Nat) (N : Nat) :
+  IntervalCut.total (fun i => a * f i) N = a * IntervalCut.total f N
+info: lean/CheckInteger.lean:38:0: FoldAverage.independentBlockHits {D U : Nat} (hD : 0 < D) (f : Nat → Nat → Nat) (m : Nat)
+  (h : ∀ (j : Nat), j < m → IntervalCut.total (f j) D = U) :
+  IntervalCut.total (FoldAverage.blockHit D f m) (D ^ m) = U ^ m
+info: lean/CheckInteger.lean:39:0: FoldAverage.rotationTotal (f : Nat → Nat) {R a : Nat} (_hR : 0 < R) (ha : a ≤ R) :
+  IntervalCut.total (fun q => f ((q + a) % R)) R = IntervalCut.total f R
+info: lean/CheckInteger.lean:40:0: FoldAverage.eighthShiftTotal (f : Nat → Nat) {R : Nat} (hR : 0 < R) (_h8 : 8 ∣ R) :
+  IntervalCut.total (fun q => f ((q + R / 8) % R)) R = IntervalCut.total f R
+info: lean/CheckInteger.lean:41:0: FoldAverage.total_add_pointwise (f g : Nat → Nat) (n : Nat) :
+  IntervalCut.total (fun i => f i + g i) n = IntervalCut.total f n + IntervalCut.total g n
+info: lean/CheckInteger.lean:42:0: FoldAverage.swapTotals (F : Nat → Nat → Nat) (S N : Nat) :
+  IntervalCut.total (fun s => IntervalCut.total (F s) N) S =
+    IntervalCut.total (fun i => IntervalCut.total (fun s => F s i) S) N
+info: lean/CheckInteger.lean:43:0: FoldAverage.constantTotal (v N : Nat) : IntervalCut.total (fun x => v) N = N * v
+info: lean/CheckInteger.lean:44:0: FoldAverage.parentAverage (F : Nat → Nat → Nat) {S N U : Nat} (hS : 0 < S)
+  (hit : ∀ (i : Nat), i < N → IntervalCut.total (fun s => F s i) S = U) :
+  ∃ s, s < S ∧ N * U ≤ S * IntervalCut.total (F s) N
+info: lean/CheckInteger.lean:45:0: FoldAverage.endpoint {N R k m U A Q : Nat} (hR : 0 < R) (F : Nat → Nat → Nat) (H : Nat → Nat → Int) (w : Int)
+  (hw : 0 < w) (bs : Nat → List Int)
+  (hit : ∀ (i : Nat), i < N → IntervalCut.total (fun s => F s i) (R ^ (k * m)) = U ^ m)
+  (hf : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.IsIndicator (F s))
+  (hs : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.Supported N (F s))
+  (pay : ∀ (s : Nat), s < R ^ (k * m) → FoldAll.Pays N (F s) (H s) w) (hbs : ∀ (s : Nat), s < R ^ (k * m) → bs s ≠ [])
+  (cov : ∀ (s : Nat), s < R ^ (k * m) → ∀ (i : Nat), i < N → F s i = 1 → C4cHeight.bin w (H s i) ∈ bs s)
+  (hkeys : ∀ (s : Nat), s < R ^ (k * m) → (bs s).length ≤ m * A ^ k * Q ^ 2) :
+  ∃ G,
+    IntervalCut.IsIndicator G ∧
+      IntervalCut.Supported N G ∧
+        IntervalCut.APFree G ∧ N * U ^ m ≤ R ^ (k * m) * m * A ^ k * Q ^ 2 * IntervalCut.total G N
+info: lean/CheckInteger.lean:46:0: FoldGrid.multipleEarlier {u v T t : Int} (eq : u - v = T * t) : u % T = v % T
+info: lean/CheckInteger.lean:47:0: FoldGrid.pivotRemainder {u v T sigma Q t : Int} (hT : T = sigma * Q) (he : u - v = sigma * t) (hn : ¬Q ∣ t) :
+  ∃ r, u % T - v % T = sigma * r ∧ ¬Q ∣ r
+info: lean/CheckInteger.lean:48:0: FoldGrid.diagonalNonzero {Q a r b c : Int} (hq : Q = 1 + a * c) (hr : ¬Q ∣ r) : a * r + Q * b ≠ 0
+info: lean/CheckInteger.lean:49:0: FoldGrid.gapAtPivot {Q a r b c sigma dx dp : Int} (hQ : Q = 1 + a * c) (hr : ¬Q ∣ r) (hs : 0 < sigma)
+  (hdx : dx = sigma * r) (hp : dp = a * dx + sigma * Q * b) : sigma ≤ dp ∨ sigma ≤ -dp
+info: lean/CheckInteger.lean:50:0: FoldGrid.buildBase {a D : Int} (ha : a ∣ D) (l : Nat) : ∃ c, 1 + D * 2 ^ l = 1 + a * c
+ℹ [18/71] Built CheckOdd (387ms)
+info: lean/CheckOdd.lean:9:0: FoldAll.finiteSelection {N : Nat} (f : Nat → Nat) (hf : IntervalCut.IsIndicator f) (hs : IntervalCut.Supported N f)
+  (H : Nat → Int) (w : Int) (hw : 0 < w) (pay : FoldAll.Pays N f H w) (bs : List Int) (hbs : bs ≠ [])
+  (cov : ∀ (i : Nat), i < N → f i = 1 → C4cHeight.bin w (H i) ∈ bs) :
+  ∃ g,
+    IntervalCut.IsIndicator g ∧
+      IntervalCut.Supported N g ∧ IntervalCut.APFree g ∧ IntervalCut.total f N ≤ bs.length * IntervalCut.total g N
+info: lean/CheckOdd.lean:10:0: FoldAll.rate51 : 100000 ^ 51 < 2 ^ 40 * 58063 ^ 51
+info: lean/CheckOdd.lean:11:0: FoldAll.rateAmplify (k t : Nat) : 100000 ^ (k * (51 * t)) ≤ 58063 ^ (k * (51 * t)) * 2 ^ (40 * k * t)
+info: lean/CheckOdd.lean:12:0: FoldAll.coefficient (B k t : Nat) :
+  B * (51 * t) * (2 ^ (20 * k * t)) ^ 2 * 2 ^ (40 * k * t) = 51 * B * t * 2 ^ (80 * k * t)
+info: lean/CheckOdd.lean:13:0: FoldAll.allNEndpoint {N k t B : Nat} (_hN : 0 < N) (_ht : 1 ≤ t) (_hk : 0 < k) (_hcap : N ≤ 2 ^ (1020 * k ^ 2 * t ^ 2))
+  (f : Nat → Nat) (hf : IntervalCut.IsIndicator f) (hs : IntervalCut.Supported N f) (H : Nat → Int) (w : Int)
+  (hw : 0 < w) (pay : FoldAll.Pays N f H w) (bs : List Int) (hbs : bs ≠ [])
+  (cov : ∀ (i : Nat), i < N → f i = 1 → C4cHeight.bin w (H i) ∈ bs)
+  (hkeys : bs.length ≤ B * (51 * t) * (2 ^ (20 * k * t)) ^ 2)
+  (hcount : N * 58063 ^ (k * (51 * t)) ≤ IntervalCut.total f N * 100000 ^ (k * (51 * t))) :
+  ∃ g,
+    IntervalCut.IsIndicator g ∧
+      IntervalCut.Supported N g ∧ IntervalCut.APFree g ∧ N ≤ 51 * B * t * 2 ^ (80 * k * t) * IntervalCut.total g N
+info: lean/CheckOdd.lean:14:0: FoldAverage.boundedKeys {L : Nat} {w h : Int} (hw : 0 < w) (hh : 0 ≤ h ∧ h < ↑L * w) :
+  C4cHeight.bin w h ∈ List.map Int.ofNat (List.range L)
+info: lean/CheckOdd.lean:15:0: FoldAverage.endpointBounded {N R k m U A Q : Nat} (hR : 0 < R) (hL : 0 < m * A ^ k * Q ^ 2) (F : Nat → Nat → Nat)
+  (H : Nat → Nat → Int) (w : Int) (hw : 0 < w)
+  (hit : ∀ (i : Nat), i < N → IntervalCut.total (fun s => F s i) (R ^ (k * m)) = U ^ m)
+  (hf : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.IsIndicator (F s))
+  (hs : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.Supported N (F s))
+  (pay : ∀ (s : Nat), s < R ^ (k * m) → FoldAll.Pays N (F s) (H s) w)
+  (rangeH :
+    ∀ (s : Nat), s < R ^ (k * m) → ∀ (i : Nat), i < N → F s i = 1 → 0 ≤ H s i ∧ H s i < ↑(m * A ^ k * Q ^ 2) * w) :
+  ∃ G,
+    IntervalCut.IsIndicator G ∧
+      IntervalCut.Supported N G ∧
+        IntervalCut.APFree G ∧ N * U ^ m ≤ R ^ (k * m) * m * A ^ k * Q ^ 2 * IntervalCut.total G N
+info: lean/CheckOdd.lean:16:0: FoldAverage.total_mul_left (a : Nat) (f : Nat → Nat) (N : Nat) :
+  IntervalCut.total (fun i => a * f i) N = a * IntervalCut.total f N
+info: lean/CheckOdd.lean:17:0: FoldAverage.independentBlockHits {D U : Nat} (hD : 0 < D) (f : Nat → Nat → Nat) (m : Nat)
+  (h : ∀ (j : Nat), j < m → IntervalCut.total (f j) D = U) :
+  IntervalCut.total (FoldAverage.blockHit D f m) (D ^ m) = U ^ m
+info: lean/CheckOdd.lean:18:0: FoldAverage.rotationTotal (f : Nat → Nat) {R a : Nat} (_hR : 0 < R) (ha : a ≤ R) :
+  IntervalCut.total (fun q => f ((q + a) % R)) R = IntervalCut.total f R
+info: lean/CheckOdd.lean:19:0: FoldAverage.eighthShiftTotal (f : Nat → Nat) {R : Nat} (hR : 0 < R) (_h8 : 8 ∣ R) :
+  IntervalCut.total (fun q => f ((q + R / 8) % R)) R = IntervalCut.total f R
+info: lean/CheckOdd.lean:20:0: FoldAverage.total_add_pointwise (f g : Nat → Nat) (n : Nat) :
+  IntervalCut.total (fun i => f i + g i) n = IntervalCut.total f n + IntervalCut.total g n
+info: lean/CheckOdd.lean:21:0: FoldAverage.swapTotals (F : Nat → Nat → Nat) (S N : Nat) :
+  IntervalCut.total (fun s => IntervalCut.total (F s) N) S =
+    IntervalCut.total (fun i => IntervalCut.total (fun s => F s i) S) N
+info: lean/CheckOdd.lean:22:0: FoldAverage.constantTotal (v N : Nat) : IntervalCut.total (fun x => v) N = N * v
+info: lean/CheckOdd.lean:23:0: FoldAverage.parentAverage (F : Nat → Nat → Nat) {S N U : Nat} (hS : 0 < S)
+  (hit : ∀ (i : Nat), i < N → IntervalCut.total (fun s => F s i) S = U) :
+  ∃ s, s < S ∧ N * U ≤ S * IntervalCut.total (F s) N
+info: lean/CheckOdd.lean:24:0: FoldAverage.endpoint {N R k m U A Q : Nat} (hR : 0 < R) (F : Nat → Nat → Nat) (H : Nat → Nat → Int) (w : Int)
+  (hw : 0 < w) (bs : Nat → List Int)
+  (hit : ∀ (i : Nat), i < N → IntervalCut.total (fun s => F s i) (R ^ (k * m)) = U ^ m)
+  (hf : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.IsIndicator (F s))
+  (hs : ∀ (s : Nat), s < R ^ (k * m) → IntervalCut.Supported N (F s))
+  (pay : ∀ (s : Nat), s < R ^ (k * m) → FoldAll.Pays N (F s) (H s) w) (hbs : ∀ (s : Nat), s < R ^ (k * m) → bs s ≠ [])
+  (cov : ∀ (s : Nat), s < R ^ (k * m) → ∀ (i : Nat), i < N → F s i = 1 → C4cHeight.bin w (H s i) ∈ bs s)
+  (hkeys : ∀ (s : Nat), s < R ^ (k * m) → (bs s).length ≤ m * A ^ k * Q ^ 2) :
+  ∃ G,
+    IntervalCut.IsIndicator G ∧
+      IntervalCut.Supported N G ∧
+        IntervalCut.APFree G ∧ N * U ^ m ≤ R ^ (k * m) * m * A ^ k * Q ^ 2 * IntervalCut.total G N
+info: lean/CheckOdd.lean:25:0: FoldScale.B_odd : FoldScale.B % 2 = 1
+info: lean/CheckOdd.lean:26:0: FoldScale.bernoulli (a n : Nat) : a ^ (n + 1) + n * a ^ n ≤ a * (a + 1) ^ n
+info: lean/CheckOdd.lean:27:0: FoldScale.doublingChunk (a : Nat) (ha : 0 < a) : 2 * a ^ a ≤ (a + 1) ^ a
+info: lean/CheckOdd.lean:28:0: FoldScale.symbolicMargin (a s : Nat) (ha : 0 < a) (hs : a * 14 ≤ s) : 10000 * a ^ s ≤ (a + 1) ^ s
+info: lean/CheckOdd.lean:29:0: FoldScale.millionMargin : 10000 * 58063 ^ FoldScale.s ≤ 58064 ^ FoldScale.s
+info: lean/CheckOdd.lean:30:0: FoldScale.Q_odd (t : Nat) (ht : 0 < t) : FoldScale.Q t % 2 = 1
+info: lean/CheckOdd.lean:31:0: FoldScale.Q_square (t : Nat) : FoldScale.Q t ^ 2 ≤ 4 * 2 ^ (40 * FoldScale.s * t)
+info: lean/CheckOdd.lean:32:0: FoldScale.capacity (t : Nat) : 2 ^ (1020 * FoldScale.s ^ 2 * t ^ 2) ≤ FoldScale.Q t ^ (FoldScale.s * 51 * t)
+info: lean/CheckOdd.lean:33:0: FoldScale.endpoint {N M z B' t : Nat}
+  (hcount : N * 58063 ^ (FoldScale.s * (51 * t)) ≤ M * 100000 ^ (FoldScale.s * (51 * t)))
+  (hselection : M ≤ B' * (51 * t) * FoldScale.Q t ^ 2 * z) : N ≤ 204 * B' * t * 2 ^ (80 * FoldScale.s * t) * z
+info: lean/CheckOdd.lean:34:0: OddTransfer.oddGap {M t : Int} {e : Nat} (hM : 1 < M) (odd : M % 2 = 1) (ht : M ^ e ∣ t) (hn : ¬M ^ (e + 1) ∣ t)
+  (k : Nat) (q : Int) : M ^ e ≤ ↑(2 ^ (k + 1) * t - q * M ^ (e + 1)).natAbs
+info: lean/CheckOdd.lean:35:0: OddTransfer.rowsLower (F : Nat → Nat) {L U N : Nat} (h : ∀ (i : Nat), i < N → L ≤ F i * U) :
+  N * L ≤ IntervalCut.total F N * U
+info: lean/CheckOdd.lean:36:0: OddTransfer.averageLower (F : Nat → Nat → Nat) {S N L U : Nat} (hS : 0 < S)
+  (hit : ∀ (i : Nat), i < N → S * L ≤ IntervalCut.total (fun j => F j i) S * U) :
+  ∃ j, j < S ∧ N * L ≤ IntervalCut.total (F j) N * U
+info: lean/CheckOdd.lean:37:0: OddTransfer.acceptedEndpoint {N t S J : Nat} (_hN : 0 < N) (_ht : 0 < t) (hS : 0 < S)
+  (_capacity : N ≤ 2 ^ (1020 * FoldScale.s ^ 2 * t ^ 2)) (F : Nat → Nat → Nat) (H : Nat → Nat → Int) (w : Int)
+  (hw : 0 < w)
+  (hit :
+    ∀ (i : Nat),
+      i < N →
+        S * 58063 ^ (FoldScale.s * (51 * t)) ≤ IntervalCut.total (fun j => F j i) S * 100000 ^ (FoldScale.s * (51 * t)))
+  (hf : ∀ (j : Nat), j < S → IntervalCut.IsIndicator (F j)) (hs : ∀ (j : Nat), j < S → IntervalCut.Supported N (F j))
+  (pay : ∀ (j : Nat), j < S → FoldAll.Pays N (F j) (H j) w) (pos : 0 < J * (51 * t) * FoldScale.Q t ^ 2)
+  (ran :
+    ∀ (j : Nat), j < S → ∀ (i : Nat), i < N → F j i = 1 → 0 ≤ H j i ∧ H j i < ↑(J * (51 * t) * FoldScale.Q t ^ 2) * w) :
+  ∃ G,
+    IntervalCut.IsIndicator G ∧
+      IntervalCut.Supported N G ∧
+        IntervalCut.APFree G ∧ N ≤ 204 * J * t * 2 ^ (80 * FoldScale.s * t) * IntervalCut.total G N
+ℹ [19/71] Built FoldWitness (2.8s)
+info: lean/FoldWitness.lean:32:0: 'FoldWitness.sumA' does not depend on any axioms
+info: lean/FoldWitness.lean:33:0: 'FoldWitness.sumR' does not depend on any axioms
+ℹ [20/71] Built Envelope (478ms)
+info: lean/Envelope.lean:87:0: 'FoldEnvelope.leastAbove' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Envelope.lean:88:0: 'FoldEnvelope.chooseScale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Envelope.lean:89:0: 'FoldEnvelope.blockMargin' depends on axioms: [propext, Quot.sound]
+info: lean/Envelope.lean:90:0: 'FoldEnvelope.hitRate' depends on axioms: [propext, Quot.sound]
+info: lean/Envelope.lean:91:0: 'FoldEnvelope.everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [21/71] Built FoldRat (1.1s)
+info: lean/FoldRat.lean:357:0: 'FoldRat.frac_mod_ap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:358:0: 'FoldRat.floor_defect_ge_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:359:0: 'FoldRat.rtotal_mul_pow_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRat.lean:360:0: 'FoldRat.independentBlockHits_le' depends on axioms: [propext, Quot.sound]
+ℹ [22/71] Built BinaryBound (391ms)
+info: lean/BinaryBound.lean:59:0: 'FoldBinary.scaleLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/BinaryBound.lean:60:0: 'FoldBinary.growth' depends on axioms: [propext, Quot.sound]
+info: lean/BinaryBound.lean:61:0: 'FoldBinary.strictMargin' does not depend on any axioms
+info: lean/BinaryBound.lean:62:0: 'FoldBinary.expGate' depends on axioms: [propext]
+info: lean/BinaryBound.lean:63:0: 'FoldBinary.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [23/71] Built FoldChart (3.9s)
+info: lean/FoldChart.lean:657:0: 'FoldChart.J_budget_pos' depends on axioms: [propext, Quot.sound]
+info: lean/FoldChart.lean:658:0: 'FoldChart.runBlock_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldChart.lean:659:0: 'FoldChart.familyH_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [24/71] Built FoldProduct (622ms)
+info: lean/FoldProduct.lean:119:0: 'FoldProduct.product_count' depends on axioms: [propext, Quot.sound]
+info: lean/FoldProduct.lean:120:0: 'FoldProduct.family_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [25/71] Built FoldMass (673ms)
+info: lean/FoldMass.lean:142:0: 'FoldMass.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMass.lean:143:0: 'FoldMass.good_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [26/71] Built FoldGridSum (1.0s)
+info: lean/FoldGridSum.lean:106:0: 'FoldGridSum.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [27/71] Built FoldRows (1.6s)
+info: lean/FoldRows.lean:233:0: 'FoldRows.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRows.lean:234:0: 'FoldRows.ordinary_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRows.lean:235:0: 'FoldRows.angular_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRows.lean:236:0: 'FoldRows.restrict_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [28/71] Built FoldMixed (13s)
+info: lean/FoldMixed.lean:230:0: 'FoldMixed.congruent_near' depends on axioms: [propext, Quot.sound]
+info: lean/FoldMixed.lean:231:0: 'FoldMixed.seam_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:232:0: 'FoldMixed.negative_midpoint_high' depends on axioms: [propext, Quot.sound]
+info: lean/FoldMixed.lean:233:0: 'FoldMixed.endpoint_raw_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:234:0: 'FoldMixed.endpoint_sheet_zero_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:235:0: 'FoldMixed.endpoint_sheet_one_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:236:0: 'FoldMixed.endpoint_retained_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:237:0: 'FoldMixed.midpoint_raw_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:238:0: 'FoldMixed.endpoint_raw_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMixed.lean:239:0: 'FoldMixed.midpoint_parent_raw_signed' depends on axioms: [propext, Quot.sound]
+info: lean/FoldMixed.lean:240:0: 'FoldMixed.endpoint_parent_raw_signed' depends on axioms: [propext, Quot.sound]
+ℹ [29/71] Built CheckFold (395ms)
+info: lean/CheckFold.lean:10:0: FoldSigned.signedFloorCap (T x1 x2 x3 m1 m2 m3 c1 c2 c3 : Int) (hx : x1 + x2 + x3 ≤ 0) (hm1 : -x1 ≤ 12 * m1)
+  (hm2 : -x2 ≤ 12 * m2) (hm3 : -x3 ≤ 12 * m3) (hc1 : 32 * c1 ≤ 16 * T + 19 * x1) (hc2 : 32 * c2 ≤ 16 * T + 19 * x2)
+  (hc3 : 32 * c3 ≤ 16 * T + 19 * x3) : 0 ≤ m1 + m2 + m3 ∧ 2 * (c1 + c2 + c3) ≤ 3 * T
+info: lean/CheckFold.lean:11:0: FoldSigned.signedCommonThreshold (T x1 x2 x3 M c1 c2 c3 : Int) (hx : x1 + x2 + x3 ≤ 0) (hm1 : -x1 ≤ 12 * M)
+  (hm2 : -x2 ≤ 12 * M) (hm3 : -x3 ≤ 12 * M) (hc1 : 32 * c1 ≤ 16 * T + 19 * x1) (hc2 : 32 * c2 ≤ 16 * T + 19 * x2)
+  (hc3 : 32 * c3 ≤ 16 * T + 19 * x3) : 0 ≤ 3 * M ∧ 2 * (c1 + c2 + c3) ≤ 3 * T
+info: lean/CheckFold.lean:12:0: FoldSigned.halfSumUnique (T q1 q2 q3 m1 m2 m3 c1 c2 c3 : Int) (_hT : 0 < T) (hm : 0 ≤ m1 + m2 + m3)
+  (hc : 2 * (c1 + c2 + c3) ≤ 3 * T) (hl1 : m1 < q1) (hl2 : m2 < q2) (hl3 : m3 < q3) (hu1 : q1 < c1) (hu2 : q2 < c2)
+  (hu3 : q3 < c3) (hmod : (2 * (q1 + q2 + q3) - T) % (2 * T) = 0) : 2 * (q1 + q2 + q3) = T
+info: lean/CheckFold.lean:13:0: FoldSigned.forcedAllLow (T q1 q2 q3 m1 m2 m3 : Int) (hm : 0 ≤ m1 + m2 + m3) (hs : 2 * (q1 + q2 + q3) = T) (h1 : m1 < q1)
+  (h2 : m2 < q2) (h3 : m3 < q3) : 2 * q1 < 2 * m1 + T ∧ 2 * q2 < 2 * m2 + T ∧ 2 * q3 < 2 * m3 + T
+info: lean/CheckFold.lean:14:0: FoldSigned.lowPropagation (T q1 q2 q3 z1 z2 z3 : Int) (hs : 2 * (q1 + q2 + q3) = T) (hz1 : 3 * z1 = 6 * q1 - T)
+  (hz2 : 3 * z2 = 6 * q2 - T) (hz3 : 3 * z3 = 6 * q3 - T) : z1 + z2 + z3 = 0
+info: lean/CheckFold.lean:15:0: FoldSigned.freshNegativeSplit (T m c q1 q2 q3 z1 z2 z3 : Int) (_hT : 0 < T) (hcap : 4 * c ≤ 3 * T + 4 * m)
+  (hl1 : m < q1) (_hl2 : m < q2) (hl3 : m < q3) (hu2 : q2 < c) (hcarry : q1 + q3 = 2 * q2 - T)
+  (hz1 : 3 * z1 = 6 * q1 - T) (hz2 : 3 * z2 = 8 * T - 12 * q2) (hz3 : 3 * z3 = 6 * q3 - T) :
+  2 * q1 < 2 * m + T ∧ 2 * m + T < 2 * q2 ∧ 2 * q3 < 2 * m + T ∧ z1 + z2 + z3 = 0
+info: lean/CheckFold.lean:16:0: FoldSigned.terminalInterval (T q1 q2 q3 : Int) (_hT : 0 < T) (h1 : 0 < q1 ∧ 6 * q1 < T) (h2 : 0 < q2 ∧ 6 * q2 < T)
+  (h3 : 0 < q3 ∧ 6 * q3 < T) : (2 * (q1 + q2 + q3) - T) % (2 * T) ≠ 0
+info: lean/CheckFold.lean:17:0: FoldSigned.activatedSeamMidpoint (T r s1 s2 : Int) (_hT : 0 < T) (hr : 500 * r < 11 * T) (hs1 : -7 * T < 500 * s1)
+  (hs2 : -7 * T < 500 * s2) (hcarry : s1 + s2 = 2 * r) : 500 * s1 < 29 * T ∧ 500 * s2 < 29 * T ∧ 6 * s1 < T ∧ 6 * s2 < T
+info: lean/CheckFold.lean:18:0: FoldSigned.activatedSeamEndpoint (T r s h : Int) (_hT : 0 < T) (hr : -7 * T < 500 * r) (hh : 500 * h < 2 * T)
+  (hs : -7 * T < 500 * s) (hcarry : s + r = 2 * h) : 500 * s < 11 * T ∧ 6 * s < T
+info: lean/CheckFold.lean:19:0: FoldSigned.activatedNextOrdinaryPhase (T s t : Int) (_hT : 0 < T) (hs1 : -7 * T < 500 * s) (hs2 : 500 * s < 29 * T)
+  (ht1 : T - 6 * s < 36 * t) (ht2 : 96 * t < 29 * T + 114 * s) : 0 < t ∧ 2 * t < T
+info: lean/CheckFold.lean:20:0: FoldSigned.terminalNarrowInterval (T q1 q2 q3 : Int) (_hT : 0 < T) (h1 : 2 * T < 25 * q1 ∧ 25 * q1 < 3 * T)
+  (h2 : 2 * T < 25 * q2 ∧ 25 * q2 < 3 * T) (h3 : 2 * T < 25 * q3 ∧ 25 * q3 < 3 * T) :
+  (2 * (q1 + q2 + q3) - T) % (2 * T) ≠ 0
+info: lean/CheckFold.lean:21:0: FoldSigned.ordinaryWidth (T x m c : Int) (hm : min (19 * x - 8 * T) 0 ≤ 32 * m) (hc1 : 32 * c ≤ 16 * T + 19 * x)
+  (hc2 : 4 * c ≤ 3 * T) : 4 * c ≤ 3 * T + 4 * m
+info: lean/CheckFold.lean:22:0: FoldSigned.clippedCapWidth (T M C : Int) (hC : 4 * C ≤ 3 * T + 4 * M) : 4 * (C - M) ≤ 3 * T
+info: lean/CheckFold.lean:23:0: FoldShear.negative_u_branches {N L U u1 u2 u3 : Int} (_hN : 0 < N) (_hL : 0 < L) (hcap : 2 * L ≤ N) (hU : 2 * U = N + L)
+  (h1 : 0 < u1) (h3 : 0 < u3) (hmid : u2 < U) (hneg : u1 + u3 = 2 * u2 - N) : u1 < L ∧ u3 < L ∧ L < u2 ∧ 2 * u2 > N
+info: lean/CheckFold.lean:24:0: FoldShear.clipped_signed_sum {N k a a' u1 u2 u3 X0 X1 Y : Int} (hneg : u1 + u3 = 2 * u2 - N) (h0 : X0 ≤ a + k * u1)
+  (h1 : X1 ≤ a' + k * u3) (hy : Y ≤ -a - a' - k * (2 * u2 - N)) : X0 + X1 + Y ≤ 0
+info: lean/CheckFold.lean:25:0: FoldShear.negative_u_opposite_sheets {N K u1 u2 u3 e1 e2 e3 t1 t2 t3 k1 k2 k3 n : Int} (hN : 0 < N)
+  (he1 : e1 = 0 ∨ e1 = 1) (he2 : e2 = 0 ∨ e2 = 1) (he3 : e3 = 0 ∨ e3 = 1) (hu : u1 + u3 - 2 * u2 = -N)
+  (ht1 : 2 * t1 = K + u1 + N * e1 + 2 * N * k1) (ht2 : 2 * t2 = K + u2 + N * e2 + 2 * N * k2)
+  (ht3 : 2 * t3 = K + u3 + N * e3 + 2 * N * k3) (hap : t1 + t3 - 2 * t2 = N * n) : e1 + e3 = 1
+info: lean/CheckFold.lean:26:0: FoldShear.equal_u_same_endpoint_sheet {N K u e1 e2 e3 t1 t2 t3 k1 k2 k3 n : Int} (hN : 0 < N) (he1 : e1 = 0 ∨ e1 = 1)
+  (he2 : e2 = 0 ∨ e2 = 1) (he3 : e3 = 0 ∨ e3 = 1) (ht1 : 2 * t1 = K + u + N * e1 + 2 * N * k1)
+  (ht2 : 2 * t2 = K + u + N * e2 + 2 * N * k2) (ht3 : 2 * t3 = K + u + N * e3 + 2 * N * k3)
+  (hap : t1 + t3 - 2 * t2 = N * n) : e1 = e3
+info: lean/CheckFold.lean:27:0: FoldShear.raw_seam_sum {N x0 c0 kap R u1 u2 u3 x1 x3 y : Int} (hk : 3 * (x0 + c0 + kap) = 2 * N)
+  (h1 : x1 = x0 + u1 + 2 * R) (h3 : x3 = x0 + u3 + 2 * R) (hy : 3 * y = 6 * c0 - 12 * R - 6 * u2 - N)
+  (hu : u1 + u3 = 2 * u2 - N) : x1 + x3 + y = -2 * kap
+info: lean/CheckFold.lean:28:0: FoldShear.seam_shear_zero {N kap beta betaNext x1 x3 y : Int} (hs : x1 + x3 + y = -2 * kap)
+  (hb : N * betaNext = kap * beta) : 2 * N * betaNext + beta * (x1 + x3 + y) = 0
+info: lean/CheckFold.lean:29:0: FoldShear.raw_parent_sum {N r qL qH : Int} (hL : 3 * qL = 2 * N + 6 * r) (hH : 3 * qH = 2 * N - 12 * r) :
+  2 * qL + qH = 2 * N
+info: lean/CheckFold.lean:30:0: FoldShear.full_shear_zero {N kap beta betaNext qL qH x1 x3 y : Int} (hq : 2 * qL + qH = 2 * N)
+  (hs : x1 + x3 + y = -2 * kap) (hb : N * betaNext = kap * beta) :
+  betaNext * qL + beta * x1 + (betaNext * qL + beta * x3) + (betaNext * qH + beta * y) = 0
+info: lean/CheckFold.lean:31:0: FoldShear.phase_sum_after_shear {N w1 w2 w3 n h1 h2 h3 v1 v2 v3 : Int} (hap : w1 + w3 - 2 * w2 = N * n)
+  (hs : h1 + h2 + h3 = 0) (hv1 : v1 = N * w1 + h1) (hv3 : v3 = N * w3 + h3)
+  (hv2 : 2 * v2 = -4 * N * w2 + N ^ 2 + 2 * h2) : 2 * (v1 + v2 + v3) = N ^ 2 * (2 * n + 1)
+info: lean/CheckFold.lean:32:0: FoldShear.fresh_raw_zero {N q1 q2 q3 z1 z2 z3 : Int} (hap : q1 + q3 - 2 * q2 = -N) (h1 : 3 * z1 = 6 * q1 - N)
+  (h3 : 3 * z3 = 6 * q3 - N) (h2 : 3 * z2 = 8 * N - 12 * q2) : z1 + z2 + z3 = 0
+info: lean/CheckFold.lean:33:0: FoldShear.inherited_raw_zero {N q1 q2 q3 z1 z2 z3 : Int} (hs : 2 * (q1 + q2 + q3) = N) (h1 : 3 * z1 = 6 * q1 - N)
+  (h2 : 3 * z2 = 6 * q2 - N) (h3 : 3 * z3 = 6 * q3 - N) : z1 + z2 + z3 = 0
+info: lean/CheckFold.lean:34:0: FoldShear.common_threshold_branches {N M q1 q2 q3 : Int} (_hN : 0 < N) (h1 : M < q1) (_h2 : M < q2) (h3 : M < q3)
+  (_c1 : 4 * q1 < 4 * M + 3 * N) (c2 : 4 * q2 < 4 * M + 3 * N) (_c3 : 4 * q3 < 4 * M + 3 * N)
+  (hap : q1 + q3 - 2 * q2 = -N) : 2 * q1 < 2 * M + N ∧ 2 * q3 < 2 * M + N ∧ 2 * M + N < 2 * q2
+info: lean/CheckFold.lean:35:0: FoldShear.inherited_all_low {N m1 m2 m3 q1 q2 q3 : Int} (hm : 0 ≤ m1 + m2 + m3) (h1 : m1 < q1) (h2 : m2 < q2)
+  (h3 : m3 < q3) (hs : 2 * (q1 + q2 + q3) = N) : 2 * q1 < 2 * m1 + N ∧ 2 * q2 < 2 * m2 + N ∧ 2 * q3 < 2 * m3 + N
+info: lean/CheckFold.lean:36:0: FoldMixed.congruent_near (S a b : Int) (_hS : 0 < S) (hlo : -S < a - b) (hhi : a - b < S) (hc : a % S = b % S) : a = b
+info: lean/CheckFold.lean:37:0: FoldMixed.seam_geometry (S r L P : Int) (hS : 0 < S) (hrlo : -7 * S < 500 * r) (hrhi : 500 * r < 11 * S)
+  (hL : 144 * L = 65 * S - 390 * r) (hP : 360 * P = 253 * S) : 0 < L ∧ 2 * L < S ∧ L < P ∧ P < S
+info: lean/CheckFold.lean:38:0: FoldMixed.negative_midpoint_high (S half r L c u s1 s3 t1 t3 phi : Int) (_hS : 0 < S) (hh : 2 * half = S)
+  (hrlo : -7 * S < 500 * r) (hrhi : 500 * r < 11 * S) (hL : 144 * L = 65 * S - 390 * r) (hc : 48 * c = 43 * S - 114 * r)
+  (hu : 0 < u) (huU : 2 * u < S + L) (hs : s1 + s3 = 2 * r) (ht1lo : 7200 * t1 > 200 * S - 1200 * s1)
+  (ht1hi : 7200 * t1 < 2175 * S + 8550 * s1) (ht3lo : 7200 * t3 > 200 * S - 1200 * s3)
+  (ht3hi : 7200 * t3 < 2175 * S + 8550 * s3) (hangle : (t1 + t3 + phi) % S = half % S) (hfold : phi % S = (c - u) % S) :
+  L < u ∧ t1 + t3 + c - u = half
+info: lean/CheckFold.lean:39:0: FoldMixed.endpoint_raw_window (S half r s h tLow tHigh D : Int) (hh : 2 * half = S) (hs : s + r = 2 * h)
+  (htLlo : 7200 * tLow > 200 * S - 1200 * s) (htLhi : 7200 * tLow < 2175 * S + 8550 * s)
+  (htHlo : 7200 * tHigh > 684 * S + 2400 * h) (htHhi : 7200 * tHigh < 1404 * S - 17100 * h)
+  (hD : D = half - tLow - tHigh) : 21 * S + 8550 * r < 7200 * D ∧ 7200 * D < 2716 * S - 1200 * r
+info: lean/CheckFold.lean:40:0: FoldMixed.endpoint_sheet_zero_low (S r L u theta0 D : Int) (hS : 0 < S) (hrlo : -7 * S < 500 * r)
+  (hrhi : 500 * r < 11 * S) (hL : 144 * L = 65 * S - 390 * r) (hu : 0 < u) (huU : 2 * u < S + L)
+  (hth : 7200 * theta0 = 1091 * S + 8550 * r + 3600 * u) (hDlo : 21 * S + 8550 * r < 7200 * D)
+  (hDhi : 7200 * D < 2716 * S - 1200 * r) (hphase : theta0 % S = D % S) : u < L ∧ theta0 = D
+info: lean/CheckFold.lean:41:0: FoldMixed.endpoint_sheet_one_cut (S half r L P u theta0 D : Int) (hS : 0 < S) (hh : 2 * half = S)
+  (hrlo : -7 * S < 500 * r) (hrhi : 500 * r < 11 * S) (hL : 144 * L = 65 * S - 390 * r) (hP : 360 * P = 253 * S)
+  (hu : 0 < u) (huU : 2 * u < S + L) (hth : 7200 * theta0 = 1091 * S + 8550 * r + 3600 * u)
+  (hDlo : 21 * S + 8550 * r < 7200 * D) (hDhi : 7200 * D < 2716 * S - 1200 * r) (hphase : (theta0 + half) % S = D % S) :
+  P < u
+info: lean/CheckFold.lean:42:0: FoldMixed.endpoint_retained_zero (S half r L P u theta0 D e : Int) (hS : 0 < S) (hh : 2 * half = S)
+  (hrlo : -7 * S < 500 * r) (hrhi : 500 * r < 11 * S) (hL : 144 * L = 65 * S - 390 * r) (hP : 360 * P = 253 * S)
+  (hu : 0 < u) (huU : 2 * u < S + L) (hth : 7200 * theta0 = 1091 * S + 8550 * r + 3600 * u)
+  (hDlo : 21 * S + 8550 * r < 7200 * D) (hDhi : 7200 * D < 2716 * S - 1200 * r) (he : e = 0 ∨ e = 1)
+  (hphase0 : e = 0 → theta0 % S = D % S) (hphase1 : e = 1 → (theta0 + half) % S = D % S) (hretain : e = 1 → u ≤ P) :
+  e = 0 ∧ u < L ∧ theta0 = D
+info: lean/CheckFold.lean:43:0: FoldMixed.midpoint_raw_signed (S half t1 t3 c u z1 z3 yV Y : Int) (hh : 2 * half = S) (hu : t1 + t3 + c - u = half)
+  (hz1 : 3 * z1 = 6 * t1 - S) (hz3 : 3 * z3 = 6 * t3 - S) (hy : 3 * yV = 6 * (c - u) - S) (hclip : Y ≤ yV) :
+  z1 + z3 + yV = 0 ∧ z1 + z3 + Y ≤ 0
+info: lean/CheckFold.lean:44:0: FoldMixed.endpoint_raw_signed (S half r u tLow tHigh theta0 D zLow zHigh xD X0 : Int) (hh : 2 * half = S)
+  (hD : D = half - tLow - tHigh) (heq : theta0 = D) (hth : 7200 * theta0 = 1091 * S + 8550 * r + 3600 * u)
+  (hx : 3600 * xD = -109 * S + 8550 * r + 3600 * u) (hzL : 3 * zLow = 6 * tLow - S) (hzH : 3 * zHigh = 6 * tHigh - S)
+  (hclip : X0 ≤ xD) : zLow + zHigh + xD = 0 ∧ zLow + zHigh + X0 ≤ 0
+info: lean/CheckFold.lean:45:0: FoldMixed.midpoint_parent_raw_signed (S r s1 s3 z1 z3 zSeam : Int) (hs : s1 + s3 = 2 * r) (hz1 : 3 * z1 = 6 * s1 - S)
+  (hz3 : 3 * z3 = 6 * s3 - S) (hzSeam : 3 * zSeam = 2 * S - 12 * r) : z1 + z3 + zSeam = 0
+info: lean/CheckFold.lean:46:0: FoldMixed.endpoint_parent_raw_signed (S r s h zLow zSeam zHigh : Int) (hs : s + r = 2 * h) (hzL : 3 * zLow = 6 * s - S)
+  (hzSeam : 3 * zSeam = 2 * S + 6 * r) (hzHigh : 3 * zHigh = -S - 12 * h) : zLow + zSeam + zHigh = 0
+info: lean/CheckFold.lean:47:0: FoldGate.smallPower : 6250 ^ 700 < 2 ^ 549 * 3629 ^ 700
+info: lean/CheckFold.lean:48:0: FoldGate.overhead : 10000 < 2 ^ 14
+info: lean/CheckFold.lean:49:0: FoldGate.lossRatio : 549 * 1000000 + 14 * 700 < 784314 * 700
+info: lean/CheckFold.lean:50:0: FoldGate.strictGate : 8 * 784314 * 10000 ^ 2 < 25049 ^ 2 * 1000000
+info: lean/CheckFold.lean:51:0: FoldGate.below : 25049 * 1000 < 2505 * 10000
+info: lean/CheckFold.lean:52:0: FoldGate.separatingColumn (Q h R : Nat) (_hQ : 2 ≤ Q) (hh : 0 < h) (hr : h < Q ^ R) :
+  ∃ i, i < R ∧ Q ^ i ∣ h ∧ ¬Q ^ (i + 1) ∣ h
+info: lean/CheckFold.lean:53:0: FoldGate.separationNumerator (Q h i t : Nat) (ht : h = Q ^ i * t) (hnd : ¬Q ^ (i + 1) ∣ h) : ¬Q ∣ t
+info: lean/CheckFold.lean:54:0: FoldGate.binExclusion (x y z l w : Int) (hx : x < l + w) (hz : z < l + w) (hy : l ≤ y) (pay : 2 * w ≤ x + z - 2 * y) :
+  False
+info: lean/CheckFold.lean:55:0: FoldAll.finiteSelection {N : Nat} (f : Nat → Nat) (hf : IntervalCut.IsIndicator f) (hs : IntervalCut.Supported N f)
+  (H : Nat → Int) (w : Int) (hw : 0 < w) (pay : FoldAll.Pays N f H w) (bs : List Int) (hbs : bs ≠ [])
+  (cov : ∀ (i : Nat), i < N → f i = 1 → C4cHeight.bin w (H i) ∈ bs) :
+  ∃ g,
+    IntervalCut.IsIndicator g ∧
+      IntervalCut.Supported N g ∧ IntervalCut.APFree g ∧ IntervalCut.total f N ≤ bs.length * IntervalCut.total g N
+info: lean/CheckFold.lean:56:0: FoldAll.rate51 : 100000 ^ 51 < 2 ^ 40 * 58063 ^ 51
+info: lean/CheckFold.lean:57:0: FoldAll.rateAmplify (k t : Nat) : 100000 ^ (k * (51 * t)) ≤ 58063 ^ (k * (51 * t)) * 2 ^ (40 * k * t)
+info: lean/CheckFold.lean:58:0: FoldAll.coefficient (B k t : Nat) :
+  B * (51 * t) * (2 ^ (20 * k * t)) ^ 2 * 2 ^ (40 * k * t) = 51 * B * t * 2 ^ (80 * k * t)
+info: lean/CheckFold.lean:59:0: FoldAll.allNEndpoint {N k t B : Nat} (_hN : 0 < N) (_ht : 1 ≤ t) (_hk : 0 < k) (_hcap : N ≤ 2 ^ (1020 * k ^ 2 * t ^ 2))
+  (f : Nat → Nat) (hf : IntervalCut.IsIndicator f) (hs : IntervalCut.Supported N f) (H : Nat → Int) (w : Int)
+  (hw : 0 < w) (pay : FoldAll.Pays N f H w) (bs : List Int) (hbs : bs ≠ [])
+  (cov : ∀ (i : Nat), i < N → f i = 1 → C4cHeight.bin w (H i) ∈ bs)
+  (hkeys : bs.length ≤ B * (51 * t) * (2 ^ (20 * k * t)) ^ 2)
+  (hcount : N * 58063 ^ (k * (51 * t)) ≤ IntervalCut.total f N * 100000 ^ (k * (51 * t))) :
+  ∃ g,
+    IntervalCut.IsIndicator g ∧
+      IntervalCut.Supported N g ∧ IntervalCut.APFree g ∧ N ≤ 51 * B * t * 2 ^ (80 * k * t) * IntervalCut.total g N
+ℹ [30/71] Built CheckRelease (306ms)
+info: lean/CheckRelease.lean:7:0: FoldEnvelope.everyLength {J : Nat} (hJ : 0 < J) (family : FoldEnvelope.Family J) (N : Nat) (hn : 0 < N) :
+  ∃ t G,
+    0 < t ∧
+      N ≤ FoldEnvelope.cap t ∧
+        (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+          IntervalCut.IsIndicator G ∧
+            IntervalCut.Supported N G ∧
+              IntervalCut.APFree G ∧ N ≤ 204 * J * t * 2 ^ (80 * FoldScale.s * t) * IntervalCut.total G N
+ℹ [31/71] Built FoldPayScore (5.3s)
+info: lean/FoldPayScore.lean:449:0: 'FoldPayScore.scoreAux_stopped' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:450:0: 'FoldPayScore.step_wrap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:451:0: 'FoldPayScore.step_gap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:452:0: 'FoldPayScore.signed_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayScore.lean:453:0: 'FoldPayScore.signed_obstruction_stepOrd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [32/71] Built FoldPayNeg (6.9s)
+info: lean/FoldPayNeg.lean:861:0: 'FoldPayNeg.neg_carry_ord' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:862:0: 'FoldPayNeg.neg_carry_angular' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:863:0: 'FoldPayNeg.neg_carry_seam_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:864:0: 'FoldPayNeg.neg_carry_seam_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayNeg.lean:865:0: 'FoldPayNeg.neg_carry_restr_dd' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [33/71] Built FoldDiscrepancy (22s)
+info: lean/FoldDiscrepancy.lean:129:0: 'FoldDiscrepancy.discrepancy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldDiscrepancy.lean:130:0: 'FoldDiscrepancy.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [34/71] Built FoldCount (637ms)
+info: lean/FoldCount.lean:115:0: 'FoldCount.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCount.lean:116:0: 'FoldCount.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCount.lean:117:0: 'FoldCount.family_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [35/71] Built FoldTable (32s)
+info: lean/FoldTable.lean:269:0: 'FoldTable.table_mono_ok' depends on axioms: [propext]
+info: lean/FoldTable.lean:270:0: 'FoldTable.enlarged_surplus_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [36/71] Built FoldPay (17s)
+info: lean/FoldPay.lean:1186:0: 'FoldPay.runBlock_sync_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [37/71] Built FoldTableOrd (60s)
+info: lean/FoldTableOrd.lean:180:0: 'FoldTableOrd.knot_struct_ok' depends on axioms: [propext]
+info: lean/FoldTableOrd.lean:181:0: 'FoldTableOrd.ord_all_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [38/71] Built FoldTableBridge (4.5s)
+info: lean/FoldTableBridge.lean:487:0: 'FoldTableBridge.toRat_evalSeg0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTableBridge.lean:488:0: 'FoldTableBridge.toRat_evalSeg1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTableBridge.lean:489:0: 'FoldTableBridge.evalSegRat_0_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTableBridge.lean:490:0: 'FoldTableBridge.evalSegRat_1_antideriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [39/71] Built FoldSpline (11s)
+info: lean/FoldSpline.lean:284:0: 'FoldSpline.spline' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:285:0: 'FoldSpline.P_rat_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:286:0: 'FoldSpline.P_rat_one_of_ge_p_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:287:0: 'FoldSpline.P_rat_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSpline.lean:288:0: 'FoldSpline.U1_rat_antideriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [40/71] Built FoldBranch (2.9s)
+info: lean/FoldBranch.lean:212:0: 'FoldBranch.safe_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBranch.lean:213:0: 'FoldBranch.ordinary_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBranch.lean:214:0: 'FoldBranch.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBranch.lean:215:0: 'FoldBranch.restrict_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [41/71] Built FoldBand (636ms)
+info: lean/FoldBand.lean:107:0: 'FoldBand.band_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldBand.lean:108:0: 'FoldBand.bands_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [42/71] Built FoldPayPivot (85s)
+info: lean/FoldPayPivot.lean:1604:0: 'FoldPayPivot.family_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [43/71] Built FoldLookup (11s)
+info: lean/FoldLookup.lean:144:0: 'FoldLookup.lookup_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [44/71] Built FoldAssembly (319ms)
+info: lean/FoldAssembly.lean:36:0: FamilyJ.family_of_rows {P R S : Rat → Rat} {D : Rat → Rat → Rat} (c : FoldRows.Rows P D R S) :
+  FoldEnvelope.Family FoldChart.J_budget
+info: lean/FoldAssembly.lean:37:0: FamilyJ.everyLength_of_rows {P R S : Rat → Rat} {D : Rat → Rat → Rat} (c : FoldRows.Rows P D R S) (N : Nat)
+  (hn : 0 < N) :
+  ∃ t G,
+    0 < t ∧
+      N ≤ FoldEnvelope.cap t ∧
+        (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+          IntervalCut.IsIndicator G ∧
+            IntervalCut.Supported N G ∧
+              IntervalCut.APFree G ∧
+                N ≤ 204 * FoldChart.J_budget * t * 2 ^ (80 * FoldScale.s * t) * IntervalCut.total G N
+info: lean/FoldAssembly.lean:38:0: FamilyJ.eventual_of_rows {P R S : Rat → Rat} {D : Rat → Rat → Rat} (c : FoldRows.Rows P D R S) (N : Nat)
+  (large : FoldEnvelope.cap (FoldBinary.cutoff FoldChart.J_budget) < N) :
+  ∃ E U G,
+    2 ^ E < N ∧
+      10000 ^ 2 * U ^ 2 < 25049 ^ 2 * E ∧
+        IntervalCut.IsIndicator G ∧ IntervalCut.Supported N G ∧ IntervalCut.APFree G ∧ N ≤ 2 ^ U * IntervalCut.total G N
+info: lean/FoldAssembly.lean:39:0: 'FamilyJ.family_of_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAssembly.lean:40:0: 'FamilyJ.family_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAssembly.lean:41:0: 'FamilyJ.everyLength_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAssembly.lean:42:0: 'FamilyJ.eventual_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [45/71] Built FoldProbe (465ms)
+info: lean/FoldProbe.lean:102:0: 'FoldProbe.probe_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [46/71] Built FoldCell (369ms)
+ℹ [47/71] Built FoldCellSpec (844ms)
+info: lean/FoldCellSpec.lean:119:0: 'FoldProbe.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [48/71] Built FoldMassFormula (2.4s)
+info: lean/FoldMassFormula.lean:84:0: 'FoldMassFormula.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [49/71] Built FoldConcave (1.4s)
+info: lean/FoldConcave.lean:117:0: 'FoldConcave.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [50/71] Built FoldOrdinary (648ms)
+info: lean/FoldOrdinary.lean:27:0: 'FoldOrdinary.from_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [51/71] Built FoldSeparation (2.1s)
+info: lean/FoldSeparation.lean:107:0: 'FoldSeparation.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSeparation.lean:108:0: 'FoldSeparation.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldSeparation.lean:109:0: 'FoldSeparation.common_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [52/71] Built FoldAngle (514ms)
+info: lean/FoldAngle.lean:84:0: 'FoldAngle.sheets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldAngle.lean:85:0: 'FoldAngle.angular_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [53/71] Built FoldPayCheck (4.1s)
+info: lean/FoldPayCheck.lean:101:0: 'FoldPayCheck.direct_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayCheck.lean:102:0: 'FoldPayCheck.high_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPayCheck.lean:103:0: 'FoldPayCheck.atR_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [54/71] Built FoldCellCheck (139s)
+info: lean/FoldCellCheck.lean:37:0: 'FoldCell.checked_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [55/71] Built FoldLocal (338ms)
+info: lean/FoldLocal.lean:29:0: 'FoldLocal.ord_residual_rat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldLocal.lean:30:0: 'FoldLocal.ordinary_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldLocal.lean:31:0: 'FoldLocal.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldLocal.lean:32:0: 'FoldLocal.family_of_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [56/71] Built FoldOuter (1.2s)
+info: lean/FoldOuter.lean:94:0: 'FoldOuter.restricted_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:95:0: 'FoldOuter.split_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:96:0: 'FoldOuter.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:97:0: 'FoldOuter.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldOuter.lean:98:0: 'FoldOuter.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [57/71] Built FoldMonotone (3.4s)
+info: lean/FoldMonotone.lean:73:0: 'FoldMonotone.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMonotone.lean:74:0: 'FoldMonotone.smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldMonotone.lean:75:0: 'FoldMonotone.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [58/71] Built FoldRect (2.5s)
+info: lean/FoldRect.lean:101:0: 'FoldRect.sheet_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldRect.lean:102:0: 'FoldRect.cash_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [59/71] Built FoldTile (783ms)
+info: lean/FoldTile.lean:105:0: 'FoldTile.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTile.lean:106:0: 'FoldTile.grid_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldTile.lean:107:0: 'FoldTile.one_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [60/71] Built FoldFinite (662ms)
+info: lean/FoldFinite.lean:80:0: 'FoldFinite.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinite.lean:81:0: 'FoldFinite.family_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinite.lean:82:0: 'FoldFinite.everyLength_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinite.lean:83:0: 'FoldFinite.eventual_of_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [61/71] Built FoldPenalty (3.5s)
+info: lean/FoldPenalty.lean:76:0: 'FoldPenalty.pre' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPenalty.lean:77:0: 'FoldPenalty.post' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPenalty.lean:78:0: 'FoldPenalty.all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPenalty.lean:79:0: 'FoldPenalty.subtract' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [62/71] Built FoldCharges (3.1s)
+info: lean/FoldCharges.lean:81:0: 'FoldCharges.charge_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCharges.lean:82:0: 'FoldCharges.charge_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldCharges.lean:83:0: 'FoldCharges.charge_last' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [63/71] Built FoldFunding (21s)
+info: lean/FoldFunding.lean:114:0: 'FoldFunding.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFunding.lean:115:0: 'FoldFunding.fund' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [64/71] Built FoldPieces (1.5s)
+info: lean/FoldPieces.lean:129:0: 'FoldPieces.low_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPieces.lean:130:0: 'FoldPieces.low_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPieces.lean:131:0: 'FoldPieces.high_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldPieces.lean:132:0: 'FoldPieces.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [65/71] Built FoldCurve (1.7s)
+info: lean/FoldCurve.lean:82:0: 'FoldCurve.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [66/71] Built FoldIntegral (1.2s)
+info: lean/FoldIntegral.lean:75:0: 'FoldIntegral.lower_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldIntegral.lean:76:0: 'FoldIntegral.sheet_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldIntegral.lean:77:0: 'FoldIntegral.angular_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [67/71] Built FoldSmall (2.8s)
+info: lean/FoldSmall.lean:58:0: 'FoldSmall.receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [68/71] Built FoldShort (53s)
+info: lean/FoldShort.lean:191:0: 'FoldShort.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldShort.lean:192:0: 'FoldShort.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [69/71] Built FoldFinish (805ms)
+info: lean/FoldFinish.lean:91:0: 'FoldFinish.angular_paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinish.lean:92:0: 'FoldFinish.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FoldFinish.lean:93:0: 'FoldFinish.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [70/71] Built FamilyJ (323ms)
+info: lean/FamilyJ.lean:23:0: familyJ : FoldEnvelope.Family J_budget
+info: lean/FamilyJ.lean:24:0: everyLength (N : Nat) (hn : 0 < N) :
+  ∃ t G,
+    0 < t ∧
+      N ≤ FoldEnvelope.cap t ∧
+        (t = 1 ∨ FoldEnvelope.cap (t - 1) < N) ∧
+          IsIndicator G ∧ Supported N G ∧ APFree G ∧ N ≤ 204 * J_budget * t * 2 ^ (80 * s * t) * total G N
+info: lean/FamilyJ.lean:25:0: eventual (N : Nat) (large : FoldEnvelope.cap (FoldBinary.cutoff J_budget) < N) :
+  ∃ E U G,
+    2 ^ E < N ∧ 10000 ^ 2 * U ^ 2 < 25049 ^ 2 * E ∧ IsIndicator G ∧ Supported N G ∧ APFree G ∧ N ≤ 2 ^ U * total G N
+info: lean/FamilyJ.lean:26:0: 'familyJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FamilyJ.lean:27:0: 'everyLength' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FamilyJ.lean:28:0: 'eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (71 jobs).
+
+real	6m1.378s
+user	10m19.658s
+sys	0m30.723s
