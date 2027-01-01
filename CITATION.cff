@@ -3,6 +3,8 @@ message: "Please cite this version of the software if you use it. The accompanyi
 type: software
 title: "A folded seam for progression-free sets of integers: exact certificate and Lean proof of the discrete integer endpoint"
 version: 1.1.0
+doi: "10.5281/zenodo.25855211"
+date-released: 2027-01-01
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25839667"

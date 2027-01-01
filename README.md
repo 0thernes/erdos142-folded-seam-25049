@@ -2,11 +2,11 @@
 
 **Reproducibility package · v1.1.0 · Alexander Stephen Donahue** · ORCID [0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25839668.svg)](https://doi.org/10.5281/zenodo.25839668)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25855211.svg)](https://doi.org/10.5281/zenodo.25855211)
 
-**Cite:** Donahue, Alexander Stephen (2026). *A folded seam for progression-free sets of integers: exact certificate and scoped Lean checks* (v1.0.2). Zenodo. https://doi.org/10.5281/zenodo.25839668. Concept DOI for all versions: https://doi.org/10.5281/zenodo.25839667.
+**Cite:** Donahue, Alexander Stephen (2027). *A folded seam for progression-free sets of integers: exact certificate and Lean proof of the discrete integer endpoint* (v1.1.0). Zenodo. https://doi.org/10.5281/zenodo.25855211. Concept DOI for all versions: https://doi.org/10.5281/zenodo.25839667. Previous version: v1.0.2, https://doi.org/10.5281/zenodo.25839668.
 
-v1.1.0 is released from tag `v1.1.0`. Its version DOI is recorded in the citation below once Zenodo has minted it; the concept DOI for all versions is https://doi.org/10.5281/zenodo.25839667.
+v1.1.0 is released from tag `v1.1.0`. Its version DOI is https://doi.org/10.5281/zenodo.25855211.
 
 The accompanying unrefereed computer-assisted argument constructs a subset of
 [1,N] of size at least N · 2^(−2.5049 √(log₂ N)) containing no nonconstant
